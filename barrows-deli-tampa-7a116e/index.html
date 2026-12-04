@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barrow's Gourmet Deli | Henderson Blvd, Tampa</title>
+<meta name="description" content="Concept preview: Barrow's Gourmet Deli, South Tampa's sandwich counter since 1984. Boar's Head meats and cheeses on La Segunda bread, weekdays 10 to 3.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17191a;
+  --ink-2:#3d4244;
+  --muted:#626a6d;
+  --page:#f6f7f6;
+  --panel:#ffffff;
+  --line:#d9dddb;
+  --dill:#4f6b2a;
+  --dill-deep:#3a5120;
+  --dill-wash:#e9efdf;
+  --open:#3f7a32;
+  --closed:#9a3b2c;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.55 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--dill-deep)}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;margin:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* counter bar */
+.counter{background:var(--ink);color:#eef0ee;font-size:15px}
+.counter .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.status{display:flex;align-items:center;gap:9px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--closed);flex:none}
+.dot.on{background:#7cc36a}
+.counter a{color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
+.counter a:hover{text-decoration:underline}
+
+/* hero */
+header.hero{padding:48px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.brand img{width:84px;height:auto}
+.brand span{font-weight:600;color:var(--ink-2);font-size:15px;line-height:1.3}
+h1{font-size:clamp(38px,5.6vw,64px);max-width:13ch}
+.lede{font-size:19px;color:var(--ink-2);max-width:34ch;margin:20px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);font-size:16px;transition:background .15s,color .15s}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.solid:hover{background:var(--dill-deep);border-color:var(--dill-deep)}
+.btn.ghost{color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.rating{margin-top:26px;font-size:15px;color:var(--ink-2)}
+.rating b{font-size:17px;color:var(--ink)}
+.stars{color:var(--dill);letter-spacing:.04em}
+.pics{position:relative;min-height:420px}
+.pics figure{margin:0;position:absolute;background:var(--panel);padding:8px;border-radius:var(--radius);box-shadow:0 14px 34px rgba(23,25,26,.14)}
+.pics img{border-radius:6px;width:100%;height:auto}
+.pics figcaption{font-size:13px;color:var(--muted);padding:7px 2px 1px}
+.pic-a{width:72%;right:0;top:0;transform:rotate(1.4deg)}
+.pic-b{width:64%;left:0;bottom:0;transform:rotate(-2deg)}
+
+/* menu board */
+section{padding:64px 0}
+.board{background:var(--ink);color:#eef0ee}
+.board-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.board h2{font-size:clamp(30px,4vw,44px);color:#fff}
+.board-head p{margin:8px 0 0;color:#b9c0bd;max-width:46ch}
+.controls{display:grid;gap:16px;margin-bottom:26px}
+.ctl-label{font-size:14px;color:#b9c0bd;margin-bottom:8px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:15px;min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid #5a6063;background:transparent;color:#eef0ee;cursor:pointer;transition:background .15s,border-color .15s}
+.chip:hover{border-color:#cfd5d2}
+.chip[aria-pressed="true"]{background:#eef0ee;color:var(--ink);border-color:#eef0ee}
+.size{display:inline-flex;border:1.5px solid #5a6063;border-radius:999px;padding:3px}
+.size button{font:inherit;font-size:15px;border:0;background:transparent;color:#eef0ee;min-height:36px;padding:0 18px;border-radius:999px;cursor:pointer}
+.size button[aria-pressed="true"]{background:#9cc36f;color:var(--ink);font-weight:600}
+.board-grid{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}
+.cats{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:6px}
+.cats button{font:inherit;font-size:15px;background:none;border:0;color:#b9c0bd;padding:6px 0;cursor:pointer;border-bottom:2px solid transparent}
+.cats button[aria-pressed="true"]{color:#fff;border-bottom-color:#9cc36f}
+.items{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:1fr auto auto;gap:6px 16px;align-items:start;padding:16px 0;border-bottom:1px solid #33383a}
+.item h3{font-size:21px;color:#fff}
+.item .desc{grid-column:1/2;margin:4px 0 0;color:#b9c0bd;font-size:15px}
+.bread{display:inline-block;margin-top:6px;font-size:13px;color:#9cc36f;font-weight:600}
+.price{font-variant-numeric:tabular-nums;font-weight:600;font-size:17px;white-space:nowrap;padding-top:3px;color:#fff}
+.price small{display:block;font-weight:400;font-size:12px;color:#8f9794;text-align:right}
+.add{width:40px;height:40px;border-radius:50%;border:1.5px solid #9cc36f;background:transparent;color:#9cc36f;font-size:22px;line-height:1;cursor:pointer;transition:background .15s,color .15s}
+.add:hover{background:#9cc36f;color:var(--ink)}
+.add:disabled{opacity:.35;cursor:not-allowed;background:none;color:#9cc36f}
+.empty{color:#b9c0bd;padding:20px 0}
+
+.slip{position:sticky;top:18px;background:var(--panel);color:var(--ink);border-radius:var(--radius);padding:22px 20px}
+.slip h3{font-size:24px}
+.slip p.hint{font-size:14px;color:var(--muted);margin:6px 0 14px}
+.slip ul{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}
+.slip li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.qty{display:inline-flex;align-items:center;gap:2px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--page);cursor:pointer;font:inherit;line-height:1}
+.qty span{min-width:20px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.slip .amt{font-variant-numeric:tabular-nums}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:18px;padding:14px 0 4px;font-variant-numeric:tabular-nums}
+.slip .small{font-size:13px;color:var(--muted);margin:0 0 14px}
+.slip .btn{width:100%;margin-top:8px}
+.slip .copy{font:inherit;background:var(--dill-wash);border:0;color:var(--dill-deep);font-weight:600;border-radius:999px;min-height:44px;width:100%;cursor:pointer}
+.slip .copy:hover{background:#dbe6cb}
+
+/* extras */
+.extras .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.extras h2{font-size:28px;margin-bottom:12px}
+.extras dl{margin:0}
+.extras .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+.extras dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}
+.extras p{color:var(--ink-2);font-size:15px;margin:12px 0 0}
+
+/* story */
+.story{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.story h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+.story p{color:var(--ink-2);margin:0 0 14px;max-width:56ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo img{border-radius:var(--radius);width:100%;height:auto}
+.praise{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.praise h3{font-size:20px;margin-bottom:10px}
+.praise ul{margin:0;padding-left:20px;color:var(--ink-2)}
+.praise li{margin:4px 0}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.visit h2{font-size:clamp(30px,4vw,42px);margin-bottom:16px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today td{font-weight:700;color:var(--dill-deep)}
+.addr{font-size:19px;margin:0 0 14px}
+.contact a{display:block;font-weight:600;font-size:18px;margin:6px 0;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+
+footer{background:var(--ink);color:#b9c0bd;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer strong{color:#fff}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);background:var(--dill-deep);color:#fff;padding:10px 18px;border-radius:999px;font-size:15px;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:900px){
+  .hero .wrap,.story .wrap,.visit .wrap{grid-template-columns:1fr}
+  .pics{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pics figure{position:static;width:auto;transform:none}
+  .board-grid{grid-template-columns:1fr}
+  .slip{position:static}
+  .extras .wrap{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  header.hero{padding-top:32px}
+  .item{grid-template-columns:1fr auto}
+  .item > div:first-child{grid-row:1/3}
+  .item .add{grid-column:2;grid-row:2;justify-self:end;align-self:end}
+  .pics{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Barrow&#x27;s Gourmet Deli | Henderson Blvd, Tampa an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+
+<div class="counter" role="region" aria-label="Open status">
+  <div class="wrap">
+    <div class="status"><span class="dot" id="dot"></span><span id="statusText">Weekdays 10 to 3 on Henderson Blvd</span></div>
+    <a href="tel:+18138700950">Call ahead: (813) 870-0950</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <img src="https://nebula.wsimg.com/944038ed84547f257d139f54ec72a475?AccessKeyId=0F39D1745B5DC1B1BF0B&amp;disposition=0&amp;alloworigin=1" alt="Barrow's round logo, Est. 1984" width="84" height="60">
+        <span>Barrow's Gourmet Deli<br>3660 Henderson Blvd, Tampa</span>
+      </div>
+      <h1>South Tampa's sandwich counter since 1984.</h1>
+      <p class="lede">Boar's Head meats and cheeses on La Segunda bread, homemade salads and a soup of the day. Weekdays, 10 to 3.</p>
+      <div class="btns">
+        <a class="btn solid" href="#board">Build a lunch order</a>
+        <a class="btn ghost" href="tel:+18138700950">Call (813) 870-0950</a>
+      </div>
+      <p class="rating"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.8</b> from 290 Google reviews &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=Barrow%27s+Gourmet+Deli+3660+Henderson+Blvd+Tampa+FL" target="_blank" rel="noopener">read them on Google</a></p>
+    </div>
+    <div class="pics">
+      <figure class="pic-a">
+        <img src="https://nebula.wsimg.com/e30e67e86bdeaa2cde18f11d8df989d6?AccessKeyId=0F39D1745B5DC1B1BF0B&amp;disposition=0&amp;alloworigin=1" alt="The Barrow's storefront on Henderson Boulevard with its black and white awning" width="323" height="184">
+        <figcaption>The awning on Henderson Blvd</figcaption>
+      </figure>
+      <figure class="pic-b">
+        <img src="https://nebula.wsimg.com/6dfa212b53d07d9cda915fce4867fded?AccessKeyId=0F39D1745B5DC1B1BF0B&amp;disposition=0&amp;alloworigin=1" alt="A spread of Barrow's sandwiches, pasta salad and dill pickles" width="306" height="225">
+        <figcaption>Sandwiches, salads and a pickle on the side</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<section class="board" id="board" aria-labelledby="boardTitle">
+  <div class="wrap">
+    <div class="board-head">
+      <div>
+        <h2 id="boardTitle">Pick your bread, then your sandwich</h2>
+        <p>Every sandwich on the posted menu, sorted by the bread it comes on. Tap + to put together the office lunch run, then call it in.</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div>
+        <div class="ctl-label" id="breadLabel">Bread</div>
+        <div class="chips" id="breads" role="group" aria-labelledby="breadLabel"></div>
+      </div>
+      <div>
+        <div class="ctl-label" id="sizeLabel">Size</div>
+        <div class="size" role="group" aria-labelledby="sizeLabel">
+          <button type="button" data-size="half" aria-pressed="true">Half</button>
+          <button type="button" data-size="whole" aria-pressed="false">Whole</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="board-grid">
+      <div>
+        <div class="cats" id="cats" role="group" aria-label="Menu section"></div>
+        <ul class="items" id="items" aria-live="polite"></ul>
+      </div>
+      <aside class="slip" aria-labelledby="slipTitle">
+        <h3 id="slipTitle">Lunch run</h3>
+        <p class="hint" id="slipHint">Nothing on the slip yet. Tap + next to a sandwich.</p>
+        <ul id="slipList"></ul>
+        <div class="total"><span>Subtotal</span><span id="slipTotal">$0.00</span></div>
+        <p class="small">Posted menu prices, before tax. Barrow's takes the order by phone.</p>
+        <button type="button" class="copy" id="copyBtn">Copy the list</button>
+        <a class="btn solid" href="tel:+18138700950">Call it in: (813) 870-0950</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="extras" aria-label="Soups, sides, sweets and drinks">
+  <div class="wrap">
+    <div>
+      <h2>Soup of the day</h2>
+      <dl>
+        <div class="row"><dt>Cup (8 oz)</dt><dd>$4.49</dd></div>
+        <div class="row"><dt>Bowl (12 oz)</dt><dd>$5.99</dd></div>
+        <div class="row"><dt>Quart (32 oz)</dt><dd>$14.99</dd></div>
+      </dl>
+      <p>The soup changes daily. Call and ask what's on today.</p>
+    </div>
+    <div>
+      <h2>Homemade sides</h2>
+      <dl>
+        <div class="row"><dt>Macaroni salad</dt><dd>$4.00</dd></div>
+        <div class="row"><dt>Pasta salad</dt><dd>$4.00</dd></div>
+        <div class="row"><dt>Dill potato salad</dt><dd>$4.00</dd></div>
+        <div class="row"><dt>Fresh fruit salad</dt><dd>$4.00</dd></div>
+        <div class="row"><dt>Boar's Head dill pickle</dt><dd>$2.00</dd></div>
+        <div class="row"><dt>Potato chips</dt><dd>$1.75</dd></div>
+      </dl>
+      <p>Add chips and a drink to a sandwich for $4.50.</p>
+    </div>
+    <div>
+      <h2>Sweets &amp; drinks</h2>
+      <dl>
+        <div class="row"><dt>Chocolate chip cookies</dt><dd>$3.25</dd></div>
+        <div class="row"><dt>Rice crispy treats</dt><dd>$3.25</dd></div>
+        <div class="row"><dt>Fresh brewed iced tea</dt><dd>$3.25</dd></div>
+        <div class="row"><dt>Fountain soda</dt><dd>$3.25</dd></div>
+        <div class="row"><dt>IBC root beer, Perrier</dt><dd>$3.75</dd></div>
+        <div class="row"><dt>Bottled water, canned soda</dt><dd>$2.50</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="duo">
+      <img src="https://nebula.wsimg.com/6c21a88bff7a093154ad612864dd8ac3?AccessKeyId=0F39D1745B5DC1B1BF0B&amp;disposition=0&amp;alloworigin=1" alt="A pressed sandwich on toasted Cuban bread with a pickle spear" width="214" height="171" loading="lazy">
+      <img src="https://nebula.wsimg.com/a5cc9726cd6e3aa0358167b9e772d017?AccessKeyId=0F39D1745B5DC1B1BF0B&amp;disposition=0&amp;alloworigin=1" alt="A ham and turkey sub with lettuce and tomato" width="208" height="166" loading="lazy">
+    </div>
+    <div>
+      <h2 id="storyTitle">Forty-plus years, one simple promise</h2>
+      <p>Barrow's opened its doors in 1984. The idea hasn't changed since: quality, freshness, and making sure the person at the counter leaves happy.</p>
+      <p>That means premium Boar's Head meats and cheeses, bread from La Segunda, and salads made in house: curry chicken with golden raisins and almonds, dill potato, seafood with lemon and horseradish.</p>
+      <div class="praise">
+        <h3>What Google reviewers keep mentioning</h3>
+        <ul>
+          <li>Quality sandwiches for a fair price</li>
+          <li>A counter that moves quickly at lunch</li>
+          <li>Friendly people behind it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visitTitle">
+  <div class="wrap">
+    <div>
+      <h2 id="visitTitle">Find the awning</h2>
+      <p class="addr">3660 Henderson Boulevard<br>Tampa, FL 33609</p>
+      <div class="contact">
+        <a href="tel:+18138700950">(813) 870-0950</a>
+        <a href="mailto:barrowsgourmet@gmail.com">barrowsgourmet@gmail.com</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=3660+Henderson+Blvd+Tampa+FL+33609" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div>
+      <table class="hours" aria-label="Opening hours">
+        <tbody id="hours"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><strong>Concept preview - not affiliated with Barrow's Gourmet Deli until approved.</strong></span>
+    <span>Menu, prices and hours from barrowsgourmet.com, December 2026.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  // Every item, bread and price below is from barrowsgourmet.com/menu.html.
+  var B = {pump:"Pumpernickel", rye:"Seeded rye", white:"White", wheat:"Wheat", cuban:"Toasted Cuban", ciab:"Toasted ciabatta"};
+  var M = [
+    {c:"cold", n:"Turkey BLT", d:"Turkey, bacon, lettuce, tomato, Russian dressing", b:"pump", h:7.49, w:12.99},
+    {c:"cold", n:"Turkey & Swiss", d:"Turkey, Swiss, lettuce, tomato, mayo", b:"pump", h:7.49, w:11.99},
+    {c:"cold", n:"Chicken Bacon Ranch", d:"Thinly sliced chicken breast, Swiss, bacon, lettuce, tomato, ranch", b:"ciab", h:null, w:13.49},
+    {c:"cold", n:"Beef & Cheddar", d:"Roast beef, bacon, cheddar, tomato, Russian dressing", b:"white", h:7.99, w:13.79},
+    {c:"cold", n:"Rancher", d:"Roast beef, havarti, lettuce, red onion, ranch", b:"white", h:7.99, w:13.79},
+    {c:"cold", n:"Triple Decker Club", d:"Turkey, ham, Swiss, bacon, lettuce, tomato, mayo", b:"pump", h:null, w:13.79},
+    {c:"cold", n:"BLT", d:"Crispy bacon, lettuce, tomato, mayo", b:"wheat", h:7.49, w:13.49},
+    {c:"cold", n:"Veggie Supreme", d:"Havarti, hardboiled egg, onion, lettuce, tomato, spinach, pickles, cucumber, honey mustard", b:"pump", h:7.99, w:11.99},
+    {c:"cold", n:"Italian", d:"Ham, salami, provolone, lettuce, tomato, Italian dressing", b:"ciab", h:null, w:12.99},
+    {c:"cold", n:"Ham & Swiss", d:"Ham, Swiss, lettuce, tomato, deli mustard", b:"rye", h:7.49, w:11.99},
+    {c:"cold", n:"Salami & Provolone", d:"Salami, provolone, lettuce, tomato, mayo, deli mustard", b:"rye", h:7.49, w:11.99},
+    {c:"salad", n:"Curry Chicken Salad", d:"Diced chicken breast, curry, golden raisins, celery, sliced almonds", b:"pump", h:7.99, w:12.99},
+    {c:"salad", n:"Egg Salad", d:"Fresh hardboiled eggs, mayo and a pinch of salt", b:"wheat", h:7.49, w:12.49},
+    {c:"salad", n:"Seafood Salad", d:"Shrimp and krab with mayo, lemon, dill and horseradish", b:"white", h:7.49, w:12.99},
+    {c:"salad", n:"Tuna Salad", d:"Chunk light tuna, fresh chopped celery, mayo", b:"rye", h:7.49, w:12.49},
+    {c:"hot", n:"Honey Mustard Pork", d:"Ham, roast pork, bacon, Swiss, lettuce, pickles, honey mustard", b:"cuban", h:7.99, w:13.99},
+    {c:"hot", n:"Cuban", d:"Ham, salami, roast pork, Swiss, pickles, lettuce, mayo, deli mustard", b:"cuban", h:7.49, w:12.99},
+    {c:"hot", n:"Monte Barrow", d:"Turkey, ham, salami, Swiss, pickles, mayo, deli mustard, toasted", b:"pump", h:7.49, w:12.49},
+    {c:"hot", n:"Turkey Melt", d:"Turkey, tomato, havarti, mayo, toasted", b:"wheat", h:7.99, w:12.99},
+    {c:"hot", n:"Reuben", d:"Corned beef, sauerkraut, Swiss, Thousand Island, toasted (pastrami or turkey on request)", b:"rye", h:7.99, w:13.79},
+    {c:"hot", n:"Tuna Melt", d:"Their tuna salad with tomato and melted cheddar, toasted", b:"rye", h:7.99, w:13.49},
+    {c:"hot", n:"Pastrami Melt", d:"Pastrami, Swiss, red onion, tomato, deli mustard, toasted", b:"rye", h:7.99, w:13.79},
+    {c:"hot", n:"Brooklyn Bridge", d:"Pastrami, corned beef, Swiss, deli mustard on soft rye", b:"rye", h:7.99, w:13.79},
+    {c:"hot", n:"The Steph", d:"Ham, salami, provolone, banana peppers, pickles, cucumber, lettuce, deli mustard, Italian dressing, toasted", b:"pump", h:null, w:null},
+    {c:"green", n:"Spinach Salad", d:"Baby spinach, walnuts, golden raisins, tomato wedges", b:null, h:null, w:7.49},
+    {c:"green", n:"House Salad", d:"Romaine, tomato, cucumber, carrots, purple cabbage", b:null, h:null, w:7.49},
+    {c:"green", n:"Chef Salad", d:"House salad topped with ham, turkey, hardboiled egg and Swiss", b:null, h:null, w:12.99},
+    {c:"green", n:"Two scoops on any salad", d:"Add tuna, egg, chicken or seafood salad", b:null, h:null, w:5.50}
+  ];
+  var CATS = [["all","Everything"],["cold","Cold"],["hot","Hot"],["salad","Salad sandwiches"],["green","Green salads"]];
+  var state = {bread:"all", cat:"all", size:"half"};
+  var slip = {};
+  var $ = function(id){return document.getElementById(id)};
+  var money = function(v){return "$" + v.toFixed(2)};
+
+  function chip(label, pressed, on){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = label;
+    b.setAttribute("aria-pressed", pressed ? "true" : "false");
+    b.addEventListener("click", on);
+    return b;
+  }
+  function drawBreads(){
+    var box = $("breads"); box.innerHTML = "";
+    box.appendChild(chip("Any bread", state.bread === "all", function(){state.bread="all"; drawBreads(); draw();}));
+    Object.keys(B).forEach(function(k){
+      box.appendChild(chip(B[k], state.bread === k, function(){state.bread=k; if(state.cat==="green") state.cat="all"; drawBreads(); drawCats(); draw();}));
+    });
+  }
+  function drawCats(){
+    var box = $("cats"); box.innerHTML = "";
+    CATS.forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = c[1];
+      b.setAttribute("aria-pressed", state.cat === c[0] ? "true" : "false");
+      b.addEventListener("click", function(){state.cat = c[0]; if(c[0]==="green"){state.bread="all"; drawBreads();} drawCats(); draw();});
+      box.appendChild(b);
+    });
+  }
+  function priceFor(it){
+    if (it.w === null) return null;
+    if (state.size === "half" && it.h !== null) return {v:it.h, s:"half"};
+    return {v:it.w, s: it.h === null && it.b ? "whole only" : (it.c === "green" ? "" : "whole")};
+  }
+  function draw(){
+    var ul = $("items"); ul.innerHTML = "";
+    var list = M.filter(function(it){
+      return (state.cat === "all" || it.c === state.cat) && (state.bread === "all" || it.b === state.bread);
+    });
+    if (!list.length){ ul.innerHTML = '<li class="empty">Nothing in this section on that bread. Try "Any bread".</li>'; return; }
+    list.forEach(function(it){
+      var p = priceFor(it);
+      var li = document.createElement("li"); li.className = "item";
+      var left = document.createElement("div");
+      left.innerHTML = "<h3></h3><p class='desc'></p>" + (it.b ? "<span class='bread'></span>" : "");
+      left.querySelector("h3").textContent = it.n;
+      left.querySelector(".desc").textContent = it.d;
+      if (it.b) left.querySelector(".bread").textContent = "on " + B[it.b].toLowerCase();
+      var pr = document.createElement("div"); pr.className = "price";
+      if (p){ pr.innerHTML = money(p.v) + (p.s ? "<small>" + p.s + "</small>" : ""); }
+      else { pr.innerHTML = "Ask<small>at the counter</small>"; }
+      var add = document.createElement("button");
+      add.type = "button"; add.className = "add"; add.textContent = "+";
+      add.setAttribute("aria-label", "Add " + it.n + " to the lunch run");
+      if (!p) add.disabled = true;
+      add.addEventListener("click", function(){
+        var key = it.n + "|" + (p.s === "half" ? "half" : "whole");
+        if (!slip[key]) slip[key] = {n:it.n, s:p.s === "half" ? "half" : (it.c === "green" ? "" : "whole"), v:p.v, q:0};
+        slip[key].q++; drawSlip(); toast(it.n + " added");
+      });
+      li.appendChild(left); li.appendChild(pr); li.appendChild(add);
+      ul.appendChild(li);
+    });
+  }
+  function drawSlip(){
+    var ul = $("slipList"); ul.innerHTML = "";
+    var keys = Object.keys(slip), total = 0;
+    $("slipHint").style.display = keys.length ? "none" : "block";
+    keys.forEach(function(k){
+      var e = slip[k]; total += e.v * e.q;
+      var li = document.createElement("li");
+      var q = document.createElement("span"); q.className = "qty";
+      var minus = document.createElement("button"); minus.type="button"; minus.textContent="−"; minus.setAttribute("aria-label","One fewer " + e.n);
+      var n = document.createElement("span"); n.textContent = e.q;
+      var plus = document.createElement("button"); plus.type="button"; plus.textContent="+"; plus.setAttribute("aria-label","One more " + e.n);
+      minus.onclick = function(){ e.q--; if(e.q<=0) delete slip[k]; drawSlip(); };
+      plus.onclick = function(){ e.q++; drawSlip(); };
+      q.appendChild(minus); q.appendChild(n); q.appendChild(plus);
+      var name = document.createElement("span"); name.textContent = e.n + (e.s ? " (" + e.s + ")" : "");
+      var amt = document.createElement("span"); amt.className = "amt"; amt.textContent = money(e.v * e.q);
+      li.appendChild(q); li.appendChild(name); li.appendChild(amt);
+      ul.appendChild(li);
+    });
+    $("slipTotal").textContent = money(total);
+  }
+  function toast(msg){
+    var t = $("toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toast._t); toast._t = setTimeout(function(){t.classList.remove("show");}, 1400);
+  }
+  $("copyBtn").addEventListener("click", function(){
+    var keys = Object.keys(slip);
+    if (!keys.length){ toast("Add something first"); return; }
+    var lines = keys.map(function(k){var e=slip[k]; return e.q + " x " + e.n + (e.s ? " (" + e.s + ")" : "");});
+    var text = "Barrow's lunch order\n" + lines.join("\n") + "\nSubtotal before tax: " + $("slipTotal").textContent;
+    var done = function(){toast("List copied");};
+    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, function(){fallback(text); done();}); }
+    else { fallback(text); done(); }
+  });
+  function fallback(text){
+    var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly",""); ta.style.position="absolute"; ta.style.left="-9999px";
+    document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} document.body.removeChild(ta);
+  }
+  document.querySelectorAll(".size button").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.size = b.getAttribute("data-size");
+      document.querySelectorAll(".size button").forEach(function(x){x.setAttribute("aria-pressed", x===b ? "true" : "false");});
+      draw();
+    });
+  });
+
+  // Open status and hours: Monday to Friday, 10:00 to 3:00, Tampa time.
+  var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  function tampaNow(){
+    try {
+      var parts = new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+      var o = {}; parts.forEach(function(p){o[p.type]=p.value;});
+      var wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday);
+      return {d:wd, m:(parseInt(o.hour,10)%24)*60 + parseInt(o.minute,10)};
+    } catch(e){ var n = new Date(); return {d:n.getDay(), m:n.getHours()*60+n.getMinutes()}; }
+  }
+  function status(){
+    var t = tampaNow(), wk = t.d >= 1 && t.d <= 5, open = wk && t.m >= 600 && t.m < 900, txt;
+    if (open){
+      var left = 900 - t.m;
+      txt = left <= 60 ? "Open now, counter closes at 3 (" + left + " min left)" : "Open now until 3:00 pm";
+    } else if (wk && t.m < 600){ txt = "Closed now, opens today at 10:00 am";
+    } else {
+      var next = t.d === 5 || t.d === 6 ? "Monday" : (t.d === 0 ? "Monday" : "tomorrow");
+      txt = "Closed now, opens " + next + " at 10:00 am";
+    }
+    $("dot").className = "dot" + (open ? " on" : "");
+    $("statusText").textContent = txt;
+    var tb = $("hours"); tb.innerHTML = "";
+    [1,2,3,4,5,6,0].forEach(function(d){
+      var tr = document.createElement("tr"); if (d === t.d) tr.className = "today";
+      var a = document.createElement("td"); a.textContent = DAYS[d] + (d === t.d ? " (today)" : "");
+      var b = document.createElement("td"); b.textContent = d >= 1 && d <= 5 ? "10:00 am - 3:00 pm" : "Closed";
+      tr.appendChild(a); tr.appendChild(b); tb.appendChild(tr);
+    });
+  }
+  drawBreads(); drawCats(); draw(); drawSlip(); status(); setInterval(status, 60000);
+})();
+</script>
+</body>
+</html>
