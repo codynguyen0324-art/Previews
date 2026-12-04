@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Molly Malone's Irish Pub | Davis Islands, Tampa</title>
+<meta name="description" content="Irish-owned pub on Davis Islands, Tampa. Guinness, whiskey, Irish food, live music and sports. Open late every night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700;800&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stout:#15110e;
+  --stout-2:#1e1814;
+  --stout-3:#2a221c;
+  --foam:#f2eadb;
+  --foam-dim:#c9bda7;
+  --muted:#a2957f;
+  --green:#3a9a5a;
+  --green-deep:#17432a;
+  --orange:#e98b3d;
+  --gold:#d9b465;
+  --line:rgba(242,234,219,.14);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--stout);color:var(--foam);font-family:"Alegreya Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Alegreya SC",Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* open strip */
+.strip{background:var(--green-deep);color:var(--foam);font-size:.95rem}
+.strip .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:44px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.status{display:flex;align-items:center;gap:10px}
+.lamp{width:10px;height:10px;border-radius:50%;background:var(--muted);flex:none}
+.lamp.on{background:#6fe08f;box-shadow:0 0 0 4px rgba(111,224,143,.18)}
+.strip a{color:var(--foam);font-weight:700;text-decoration:none}
+
+/* header */
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--foam);text-decoration:none;font-family:"Alegreya SC",serif;font-weight:700;font-size:1.15rem}
+.mono{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--green-deep);border:2px solid var(--gold);color:var(--gold);font-size:1.05rem;font-weight:800}
+nav.links{display:flex;gap:22px}
+nav.links a{color:var(--foam-dim);text-decoration:none;font-weight:500}
+nav.links a:hover{color:var(--foam)}
+@media (max-width:720px){nav.links{display:none}}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800;color:var(--foam)}
+.hero h1 span{display:block;color:var(--green);font-size:clamp(1.4rem,3vw,2.2rem);font-weight:700;margin-top:10px}
+.lede{font-size:1.25rem;color:var(--foam-dim);max-width:34ch;margin:22px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.02rem;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--green);color:#0d1a11}
+.btn.ghost{border-color:var(--line);color:var(--foam)}
+.btn.ghost:hover{border-color:var(--gold)}
+.arch{border-radius:260px 260px var(--radius) var(--radius);border:3px solid var(--gold);background:radial-gradient(120% 80% at 50% 0%,#24563a 0%,var(--green-deep) 45%,var(--stout-2) 100%);padding:96px 34px 34px;text-align:center;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.arch .t1{font-family:"Alegreya SC",serif;font-size:1.25rem;color:#ecd08f}
+.arch .t2{font-family:"Alegreya SC",serif;font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800;line-height:1.1}
+.arch .t3{color:var(--foam-dim);margin:4px 0 14px}
+.arch .t4{border-top:1px solid var(--line);padding-top:14px;color:var(--foam);font-weight:500}
+.cap{font-size:.92rem;color:var(--muted);margin-top:10px;text-align:center}
+@media (max-width:860px){
+  .hero{padding:32px 0 28px}
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .arch{min-height:360px;max-width:520px;margin:0 auto;border-radius:200px 200px var(--radius) var(--radius);padding:80px 22px 26px}
+}
+
+/* rating */
+.rating{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rating .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;padding-top:18px;padding-bottom:18px}
+.stars{color:var(--gold);font-size:1.3rem;line-height:1}
+.rating strong{font-size:1.3rem}
+.rating p{margin:0;color:var(--foam-dim)}
+
+section{padding:72px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3rem)}
+.sec-head p{margin:0;color:var(--foam-dim);max-width:46ch}
+
+/* what's on */
+#whatson{background:var(--stout-2)}
+.mats{display:flex;gap:14px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.mat{flex:none;scroll-snap-align:start;width:92px;height:92px;border-radius:50%;border:2px solid var(--line);background:var(--stout-3);color:var(--foam);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;position:relative;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+.mat:hover{border-color:var(--foam-dim)}
+.mat .dw{font-size:.82rem;color:var(--muted);font-weight:500}
+.mat .dn{font-family:"Alegreya SC",serif;font-size:1.7rem;font-weight:700;line-height:1}
+.mat .mo{font-size:.78rem;color:var(--muted)}
+.mat .pip{position:absolute;top:12px;right:14px;width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.mat[aria-pressed="true"]{background:var(--green-deep);border-color:var(--green);transform:translateY(-3px)}
+.mat[aria-pressed="true"] .dw,.mat[aria-pressed="true"] .mo{color:var(--foam-dim)}
+.night{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;margin-top:10px}
+.card{background:var(--stout);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.night h3{font-size:1.9rem}
+.when{color:var(--gold);font-weight:700;margin:8px 0 18px;font-size:1.1rem}
+.evt{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.evt:first-of-type{border-top:0}
+.evt b{display:block;font-size:1.15rem}
+.evt span{color:var(--foam-dim)}
+.evt i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:8px;background:var(--orange)}
+.evt.quiet i{background:var(--muted)}
+.upnext h3{font-size:1.35rem;margin-bottom:12px}
+.upnext ul{list-style:none;margin:0;padding:0}
+.upnext li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.upnext li:first-child{border-top:0}
+.upnext li span:last-child{color:var(--gold);font-weight:700;text-align:right;white-space:nowrap}
+.fb{margin-top:16px;font-size:.95rem;color:var(--foam-dim)}
+@media (max-width:820px){.night{grid-template-columns:1fr}.mat{width:80px;height:80px}.mat .dn{font-size:1.45rem}}
+
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tab{font:inherit;font-weight:700;border:2px solid var(--line);background:transparent;color:var(--foam-dim);border-radius:999px;padding:8px 18px;cursor:pointer;min-height:44px}
+.tab[aria-selected="true"]{background:var(--foam);color:var(--stout);border-color:var(--foam)}
+.filters{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:26px;color:var(--foam-dim)}
+.filters label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:36px}
+.filters input{accent-color:var(--green);width:18px;height:18px}
+.menu-note{color:var(--muted);font-size:.95rem;margin:0 0 22px}
+.dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+.dish{padding:16px 0;border-top:1px dashed var(--line)}
+.dish h4{margin:0;font-family:"Alegreya SC",serif;font-size:1.25rem;font-weight:700;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.dish p{margin:4px 0 0;color:var(--foam-dim)}
+.tag{font-family:"Alegreya Sans",sans-serif;font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 9px}
+.tag.h{background:var(--gold);color:var(--stout)}
+.tag.v{background:var(--green-deep);color:#a9e7bd}
+.empty{color:var(--muted);grid-column:1/-1;padding:16px 0}
+.menu-foot{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.pint{width:64px;height:104px;border-radius:8px 8px 14px 14px;background:linear-gradient(#efe6d2 0 22%,#1a0f0a 22% 100%);border:2px solid rgba(242,234,219,.35);clip-path:polygon(0 0,100% 0,88% 100%,12% 100%);display:block}
+.menu-foot p{margin:0;color:var(--foam-dim)}
+@media (max-width:720px){.dishes{grid-template-columns:1fr}.menu-foot{grid-template-columns:auto 1fr}}
+
+/* paddy-o */
+#paddyo{background:var(--green-deep)}
+.po{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.po h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:16px}
+.po p{color:var(--foam-dim);margin:0 0 14px}
+.welcome{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.welcome div{background:rgba(0,0,0,.22);border:1px solid rgba(242,234,219,.18);border-radius:var(--radius);padding:20px}
+.welcome div:first-child{border-radius:120px 120px var(--radius) var(--radius);padding-top:46px;text-align:center}
+.welcome b{display:block;font-family:"Alegreya SC",serif;font-size:1.3rem;margin-bottom:4px}
+.welcome span{color:var(--foam-dim)}
+.sports{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.sports li{border:1px solid rgba(242,234,219,.3);border-radius:999px;padding:5px 14px;font-weight:500}
+@media (max-width:820px){.po{grid-template-columns:1fr}}
+
+/* story */
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.story .front{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;min-height:260px}
+.story .front span{display:flex;align-items:flex-end;padding:16px;font-family:"Alegreya SC",serif;font-weight:700;font-size:1.1rem}
+.story .front span:nth-child(1){background:#1f6b3d}
+.story .front span:nth-child(2){background:var(--foam);color:var(--stout)}
+.story .front span:nth-child(3){background:#e08a42;color:var(--stout)}
+.story h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:18px}
+.story p{color:var(--foam-dim);margin:0 0 14px;max-width:58ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.facts div{border-left:3px solid var(--orange);padding:2px 0 2px 12px}
+.facts b{display:block;font-family:"Alegreya SC",serif;font-size:1.6rem;color:var(--foam)}
+.facts span{color:var(--muted);font-size:.95rem}
+@media (max-width:820px){.story{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
+
+/* words */
+#words{background:var(--stout-2)}
+.quotes{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+.quotes blockquote{margin:0;background:var(--stout);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.quotes blockquote p{margin:0 0 12px;font-size:1.12rem}
+.quotes cite{font-style:normal;color:var(--gold);font-weight:700}
+.quotes .stack{display:grid;gap:20px}
+.src{margin-top:16px;font-size:.92rem;color:var(--muted)}
+@media (max-width:820px){.quotes{grid-template-columns:1fr}}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.visit h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:12px 0;border-top:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--gold);font-weight:700}
+.hours small{display:block;color:var(--muted);font-weight:400}
+.addr{font-size:1.2rem;margin:0 0 18px}
+.contact-list{list-style:none;padding:0;margin:0 0 22px}
+.contact-list li{padding:8px 0}
+.selfie{margin-top:22px;padding:18px;border:1px dashed rgba(217,180,101,.5);border-radius:var(--radius);color:var(--foam-dim)}
+@media (max-width:820px){.visit{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.92rem}
+footer p{margin:0 0 6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Molly Malone&#x27;s Irish Pub | Davis Islands, Tampa an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+
+<div class="strip" role="status">
+  <div class="wrap">
+    <div class="status"><span class="lamp" id="lamp"></span><span id="openText">Hours: open every day, late</span></div>
+    <a href="tel:+18133042777">(813) 304-2777</a>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Molly Malone's Irish Pub, home">
+      <span class="mono" aria-hidden="true">MM</span>
+      Molly Malone's
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#whatson">What's on</a>
+      <a href="#menu">Menu</a>
+      <a href="#paddyo">The Paddy-O</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Molly Malone's Irish&nbsp;Pub <span>on Davis Islands, Tampa</span></h1>
+      <p class="lede">Owned by Dubliners, pouring a proper Guinness since 2013. Irish food, a deep whiskey shelf, live music and the match on, open late every night of the week.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:+18133042777">Call (813) 304-2777</a>
+        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Molly+Malone%27s+Irish+Pub+304+E+Davis+Blvd+Tampa+FL+33606" target="_blank" rel="noopener">Directions</a>
+        <a class="btn ghost" href="#whatson">What's on tonight</a>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <div class="arch">
+        <span class="t1" id="archDay">Tonight</span>
+        <span class="t2" id="archEvent">A regular night at the pub</span>
+        <span class="t3" id="archSub"></span>
+        <span class="t4" id="archHours"></span>
+      </div>
+      <figcaption class="cap">Tap "What's on" for the next two weeks</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="rating">
+  <div class="wrap">
+    <span class="stars" aria-hidden="true">&#9733;</span>
+    <strong>4.5 on Google</strong>
+    <p>from 529 reviews on Google Maps. <a href="https://www.google.com/maps/search/?api=1&query=Molly+Malone%27s+Irish+Pub+304+E+Davis+Blvd+Tampa+FL" target="_blank" rel="noopener">Read the reviews</a></p>
+  </div>
+</div>
+
+<section id="whatson">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What's on at Molly's</h2>
+      <p>Pick a night. Open mic every Thursday, a bluegrass jam, a traditional Irish session and ukulele night once a month, and live music most Fridays and Saturdays.</p>
+    </div>
+    <div class="mats" id="mats" role="group" aria-label="Choose a day"></div>
+    <div class="night">
+      <div class="card" aria-live="polite">
+        <h3 id="nightTitle">Tonight</h3>
+        <p class="when" id="nightHours"></p>
+        <div id="nightEvents"></div>
+      </div>
+      <div class="card upnext">
+        <h3>The monthly nights, next up</h3>
+        <ul id="upnext"></ul>
+        <p class="fb">Band line-ups and last-minute changes go up first on <a href="https://www.facebook.com/MollyMalonesDavisIslands/" target="_blank" rel="noopener">Molly's Facebook page</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The menu</h2>
+      <p>Island breakfast, pub lunch and a Dublin-style dinner: shepherd's pie from a family recipe, corned beef and cabbage, Molly's mussels.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="filters">
+      <label><input type="checkbox" id="fHouse"> House specialties only</label>
+      <label><input type="checkbox" id="fVeg"> Vegetarian</label>
+    </div>
+    <p class="menu-note">Prices are left off this preview until Molly's confirms the current ones.</p>
+    <div class="dishes" id="dishes"></div>
+    <div class="menu-foot">
+      <span class="pint" aria-hidden="true"><span></span></span>
+      <p>Full liquor bar with wine, craft cocktails and your pint of choice. The weekend breakfast menu suggests an Irish coffee, a Bloody Mary or a mimosa to go with it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="paddyo">
+  <div class="wrap po">
+    <div>
+      <h2>Come have a seat on the Paddy-O</h2>
+      <p>The covered outdoor deck is pet-friendly and big enough for groups, families with kids and the happy-hour crowd. Inside, the pub was newly renovated, with waiter service and take-out too.</p>
+      <p>And the match is always on. Molly's shows:</p>
+      <ul class="sports">
+        <li>Lightning (NHL)</li><li>Buccaneers (NFL)</li><li>Premier League</li><li>European Cup</li><li>World Cup soccer</li><li>Rugby</li>
+      </ul>
+    </div>
+    <div class="welcome">
+      <div><b>Dogs welcome</b><span>on the deck and the porch</span></div>
+      <div><b>Families</b><span>kids' menu: the Little Leprechauns</span></div>
+      <div><b>Groups</b><span>happy hour crowds and big tables</span></div>
+      <div><b>Weekends from 7 AM</b><span>doors open early Saturday and Sunday, and there's a full Island Breakfast menu</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div class="front" aria-hidden="true"><span>Dublin</span><span>to the</span><span>Island</span></div>
+    <div>
+      <h2>From Dublin to Davis Islands</h2>
+      <p>Molly's is named after Dublin's own Molly Malone, and the owners are Dubliners too. John has lived in this neighbourhood since 1989 and has been behind a bar since 1994, so plenty of people on the island already know him.</p>
+      <p>The pub opened in 2013 and is a member of the Davis Island Civic Association. Everyone is welcome, as they put it themselves: from the wee ones to the old ones.</p>
+      <div class="facts">
+        <div><b>2013</b><span>opened on the island</span></div>
+        <div><b>1989</b><span>John's been a neighbour since</span></div>
+        <div><b>3 AM</b><span>closing time, six nights a week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="words">
+  <div class="wrap">
+    <div class="sec-head"><h2>In their words</h2></div>
+    <div class="quotes">
+      <blockquote>
+        <p>"Been coming here for years. By far the best bar in the Tampa area. Great food, bartenders, and John makes everyone feel like a regular. A great place to meet the locals at a happy hour or catch a lightning game. Aoife can craft any drink you can think of and even throw out a few of her own. Make sure to stop by if you are on the island."</p>
+        <cite>Jake</cite>
+      </blockquote>
+      <div class="stack">
+        <blockquote>
+          <p>"Really friendly staff. Dog-friendly on the porch. Great talent at open mic on Thursdays."</p>
+          <cite>Adam</cite>
+        </blockquote>
+        <blockquote>
+          <p>"Great atmosphere, food, and music. We had a fantastic time!"</p>
+          <cite>Shellie</cite>
+        </blockquote>
+      </div>
+    </div>
+    <p class="src">Testimonials as published on mollymalonestampa.com (Adam's is shortened).</p>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Find us on the island</h2>
+      <p class="addr">304 E Davis Blvd, Ste E<br>Tampa, FL 33606</p>
+      <ul class="contact-list">
+        <li>Phone: <a href="tel:+18133042777">(813) 304-2777</a></li>
+        <li>Email: <a href="mailto:mollymalonesip@gmail.com">mollymalonesip@gmail.com</a></li>
+        <li>Cash and all major credit cards</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=Molly+Malone%27s+Irish+Pub+304+E+Davis+Blvd+Tampa+FL+33606" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="https://www.facebook.com/MollyMalonesDavisIslands/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <p class="selfie">Got a picture of yourself with Molly? Send it to <a href="mailto:mollymalonesip@gmail.com">mollymalonesip@gmail.com</a> and it may be featured on the site.</p>
+    </div>
+    <div>
+      <table class="hours" aria-label="Opening hours">
+        <tbody id="hoursBody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Concept preview - not affiliated with Molly Malone's Irish Pub until approved.</p>
+    <p>Details, menu and events come from mollymalonestampa.com. Their own photos go in once the site is approved. Rating from Google Maps, December 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Hours from their site. Times in minutes after midnight; close past 24h means next morning.
+  var HOURS = {
+    0:{o:7*60, c:27*60, label:"7 AM – 3 AM"},   // Sun
+    1:{o:16*60, c:25*60, label:"4 PM – 1 AM", note:"Football season"}, // Mon
+    2:{o:16*60, c:27*60, label:"4 PM – 3 AM"},
+    3:{o:16*60, c:27*60, label:"4 PM – 3 AM"},
+    4:{o:16*60, c:27*60, label:"4 PM – 3 AM"},
+    5:{o:16*60, c:27*60, label:"4 PM – 3 AM"},
+    6:{o:7*60, c:27*60, label:"7 AM – 3 AM"}    // Sat
+  };
+  var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  function eastern(){
+    try{
+      var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
+      var g={};p.forEach(function(x){g[x.type]=x.value;});
+      return {y:+g.year,m:+g.month-1,d:+g.day,min:(+g.hour%24)*60+(+g.minute)};
+    }catch(e){var n=new Date();return {y:n.getFullYear(),m:n.getMonth(),d:n.getDate(),min:n.getHours()*60+n.getMinutes()};}
+  }
+  function fmt(min){min=min%(24*60);var h=Math.floor(min/60),m=min%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(m?":"+(m<10?"0":"")+m:"")+" "+ap;}
+
+  var now=eastern();
+  var today=new Date(Date.UTC(now.y,now.m,now.d));
+  var dow=today.getUTCDay();
+
+  // open / closed
+  var lamp=document.getElementById("lamp"), txt=document.getElementById("openText");
+  var prev=HOURS[(dow+6)%7], cur=HOURS[dow], msg, open=false;
+  if(now.min < prev.c-24*60){open=true;msg="Open now, until "+fmt(prev.c);}
+  else if(now.min>=cur.o && now.min<cur.c){open=true;msg="Open now, until "+fmt(cur.c)+(cur.c>=24*60?" tonight":"");}
+  else if(now.min<cur.o){msg="Closed now. Opens today at "+fmt(cur.o);}
+  else {msg="Closed now";}
+  lamp.classList.toggle("on",open);
+  txt.textContent=msg;
+
+  // events from their events page
+  function nth(date){return Math.floor((date.getUTCDate()-1)/7)+1;}
+  function eventsFor(date){
+    var d=date.getUTCDay(), n=nth(date), out=[];
+    if(d===4) out.push({t:"Island Jams Open Mic",s:"Every Thursday, 9:00 PM. Bring an instrument or just listen."});
+    if(d===2 && n===1) out.push({t:"Bluegrass Jam",s:"First Tuesday of the month."});
+    if(d===0 && n===3) out.push({t:"Traditional Irish Music Session",s:"Third Sunday of the month."});
+    if(d===0 && n===4) out.push({t:"Ukulele Open Mic",s:"Fourth Sunday of the month."});
+    if(d===5||d===6) out.push({t:"Live music",s:"Most Fridays and Saturdays. Check Facebook for who's playing."});
+    return out;
+  }
+  function addDays(dt,k){return new Date(dt.getTime()+k*86400000);}
+
+  var mats=document.getElementById("mats"), buttons=[];
+  for(var i=0;i<14;i++){
+    (function(i){
+      var dt=addDays(today,i), ev=eventsFor(dt);
+      var b=document.createElement("button");
+      b.type="button";b.className="mat";
+      b.setAttribute("aria-pressed",i===0?"true":"false");
+      b.setAttribute("aria-label",(i===0?"Today, ":"")+DAYS[dt.getUTCDay()]+" "+MON[dt.getUTCMonth()]+" "+dt.getUTCDate()+(ev.length?", "+ev.map(function(e){return e.t}).join(", "):""));
+      b.innerHTML='<span class="dw">'+(i===0?"Today":DAYS[dt.getUTCDay()].slice(0,3))+'</span><span class="dn">'+dt.getUTCDate()+'</span><span class="mo">'+MON[dt.getUTCMonth()]+'</span>'+(ev.length?'<span class="pip" aria-hidden="true"></span>':'');
+      b.addEventListener("click",function(){
+        buttons.forEach(function(x){x.setAttribute("aria-pressed","false");});
+        b.setAttribute("aria-pressed","true");show(i);
+      });
+      buttons.push(b);mats.appendChild(b);
+    })(i);
+  }
+  function show(i){
+    var dt=addDays(today,i), d=dt.getUTCDay(), h=HOURS[d], ev=eventsFor(dt);
+    document.getElementById("nightTitle").textContent=(i===0?"Tonight, ":i===1?"Tomorrow, ":"")+DAYS[d]+" "+MON[dt.getUTCMonth()]+" "+dt.getUTCDate();
+    document.getElementById("nightHours").textContent="Open "+h.label+(h.note?" ("+h.note+")":"");
+    var box=document.getElementById("nightEvents");box.innerHTML="";
+    if(!ev.length){ev=[{t:"A regular night at the pub",s:"No set event listed. Pints, whiskey, food and whatever match is on.",q:1}];}
+    ev.forEach(function(e){
+      var r=document.createElement("div");r.className="evt"+(e.q?" quiet":"");
+      r.innerHTML='<i aria-hidden="true"></i><div><b></b><span></span></div>';
+      r.querySelector("b").textContent=e.t;r.querySelector("span").textContent=e.s;box.appendChild(r);
+    });
+  }
+  show(0);
+  (function(){
+    var ev=eventsFor(today), h=HOURS[dow];
+    document.getElementById("archDay").textContent="Tonight, "+DAYS[dow];
+    document.getElementById("archEvent").textContent=ev.length?ev[0].t:"Pints, whiskey and the match";
+    document.getElementById("archSub").textContent=ev.length?ev[0].s:"No set event tonight. Plenty of room at the bar.";
+    document.getElementById("archHours").textContent="Open "+h.label+(h.note?" ("+h.note+")":"");
+  })();
+
+  // next date of each monthly night
+  function nextNth(weekday,n){
+    for(var k=0;k<70;k++){var dt=addDays(today,k);if(dt.getUTCDay()===weekday&&nth(dt)===n)return dt;}
+  }
+  var up=[["Bluegrass Jam",2,1],["Traditional Irish Session",0,3],["Ukulele Open Mic",0,4]].map(function(a){return {t:a[0],d:nextNth(a[1],a[2])};});
+  up.sort(function(a,b){return a.d-b.d;});
+  var ul=document.getElementById("upnext");
+  up.forEach(function(u){
+    var li=document.createElement("li"), k=Math.round((u.d-today)/86400000);
+    li.innerHTML="<span></span><span></span>";
+    li.firstChild.textContent=u.t;
+    li.lastChild.textContent=(k===0?"Today":k===1?"Tomorrow":DAYS[u.d.getUTCDay()].slice(0,3)+" "+MON[u.d.getUTCMonth()]+" "+u.d.getUTCDate());
+    ul.appendChild(li);
+  });
+
+  // hours table
+  var hb=document.getElementById("hoursBody"), order=[1,2,3,4,5,6,0];
+  order.forEach(function(d){
+    var tr=document.createElement("tr");if(d===dow)tr.className="today";
+    tr.innerHTML="<td></td><td></td>";
+    tr.firstChild.textContent=DAYS[d];
+    tr.lastChild.textContent=HOURS[d].label;
+    if(HOURS[d].note){var s=document.createElement("small");s.textContent=HOURS[d].note;tr.lastChild.appendChild(s);}
+    hb.appendChild(tr);
+  });
+
+  // menu, from their own full menu (items and descriptions; prices to be confirmed)
+  var MENU={
+    "Island Breakfast":[
+      {n:"Eggs Benedict",d:"Two poached eggs with house hollandaise on an English muffin, with meat and hash browns, home fries or grits."},
+      {n:"Crab Cake Benedict",d:"Two crab cakes topped with poached eggs and hollandaise on an English muffin."},
+      {n:"Corned Beef Hash",d:"Homemade, an island favourite. Two eggs any style and a biscuit or toast."},
+      {n:"French Toast",d:"Homemade cinnamon vanilla French toast with meat or a side of fruit.",v:1},
+      {n:"Breakfast Sandwich",d:"Any-style egg on an English muffin or toast, with meat and cheese."},
+      {n:"The Dubliner Omelette",d:"Green peppers, onions, bacon, sausage, ham and cheddar."},
+      {n:"Vegetarian Omelette",d:"Spinach, mushrooms and goat cheese.",v:1},
+      {n:"Western Omelette",d:"Green peppers, onions, ham and cheddar."},
+      {n:"Create Your Own Omelette",d:"Any six fillings: veg, meats and six cheeses including goat and blue."},
+      {n:"One, Two or Three Egg Breakfast",d:"Eggs any style with hash browns, home fries or grits, meat and toast or a biscuit."},
+      {n:"Pancakes",d:"Three homemade pancakes: original, blueberry, banana walnut or chocolate chip.",v:1},
+      {n:"Healthy Start",d:"Fresh fruit bowl with a cup of yogurt and crunchy granola.",v:1}
+    ],
+    "Starters & Soups":[
+      {n:"Molly's Mussels",d:"White wine, butter and garlic sauce with shallots, served with fresh bread.",h:1},
+      {n:"Reuben Sliders",d:"Four sliders of grilled corned beef, sauerkraut and special sauce on warm rolls.",h:1},
+      {n:"Guinness Onion Rings",d:"A generous basket of homemade Guinness-battered rings.",v:1},
+      {n:"Molly's Chicken Wings",d:"Buffalo, BBQ or garlic-parmesan. An island favourite."},
+      {n:"Baked Goat Cheese",d:"Melted over marinara on crispy garlic toast.",v:1},
+      {n:"Salmon Spread",d:"Homemade, with capers and onion and toast points."},
+      {n:"Basket of Shrimp",d:"Six, fried, blackened or grilled, with marinara."},
+      {n:"Homemade Potato Leek Soup",d:"By the cup or the bowl. There's a soup of the day too."}
+    ],
+    "Salads":[
+      {n:"Dublin Blue",d:"Romaine, apple, dried cranberries, blueberries and candied walnuts, balsamic vinaigrette and blue cheese.",v:1},
+      {n:"Pear & Arugula",d:"Candied walnuts, homemade blackberry vinaigrette and shaved parmesan.",v:1},
+      {n:"Strawberry & Spinach",d:"Red onion, candied walnuts, homemade strawberry ranch and feta.",v:1},
+      {n:"Caesar",d:"Romaine, croutons and shaved parmesan. Add chicken, salmon, shrimp, tuna or chicken salad.",v:1}
+    ],
+    "Sandwiches":[
+      {n:"Corned Beef Reuben",d:"Homemade corned beef, sauerkraut and Swiss, grilled on rye with the special sauce.",h:1},
+      {n:"Beef Burger",d:"Cooked to order on a kaiser roll with lettuce, tomato and onion."},
+      {n:"Molly's Veggie Burger",d:"On a kaiser roll with lettuce, tomato and onion.",v:1},
+      {n:"Fresh Fish Sandwich",d:"Grilled and seasoned on a kaiser roll with tartar sauce."},
+      {n:"Grilled Chicken",d:"Chicken breast on a kaiser roll with lettuce, tomato and onion."},
+      {n:"Chicken Salad",d:"Homemade, on cinnamon raisin bread."},
+      {n:"Tuna Salad",d:"Homemade, on white or wheat."},
+      {n:"B.L.T.",d:"Tomato, crispy bacon and romaine on toast."}
+    ],
+    "Dinner":[
+      {n:"Shepherd's Pie",d:"Ground beef, carrots and peas under mashed potato and melted cheddar. The recipe is from Dublin."},
+      {n:"Corned Beef and Cabbage",d:"A classic Dublin family recipe, with mashed potato."},
+      {n:"Fish and Chips",d:"Lightly battered cod with fresh-cut chips and tartar sauce. Yes, there's malt vinegar."},
+      {n:"Salmon",d:"Baked with butter, lemon and fresh herbs, with mashed potato and the vegetable of the day."},
+      {n:"Roasted Chicken",d:"Half a chicken with herbs, mashed potato and the vegetable of the day."},
+      {n:"Molly's Dinner Special",d:"Ask your server about the chef's new special."}
+    ],
+    "Little Leprechauns":[
+      {n:"Kids' Pancakes",d:"Original, blueberry, chocolate chip or banana walnut, with juice or milk.",v:1},
+      {n:"Kids' French Toast",d:"With meat or fruit, plus juice or milk.",v:1},
+      {n:"Kids' Fish & Chips",d:"With milk, orange juice or soda."},
+      {n:"Kids' Shepherd's Pie",d:"A smaller plate of the Dublin recipe."},
+      {n:"Grilled Cheese & Fries",d:"White or wheat with American cheese.",v:1},
+      {n:"Kids' Cheeseburger or Chicken Strips",d:"With fries. Swap in fruit or carrot sticks."}
+    ]
+  };
+  var tabs=document.getElementById("tabs"), dishes=document.getElementById("dishes"), cat="Dinner";
+  var fH=document.getElementById("fHouse"), fV=document.getElementById("fVeg");
+  Object.keys(MENU).forEach(function(k){
+    var t=document.createElement("button");t.type="button";t.className="tab";t.setAttribute("role","tab");t.textContent=k;
+    t.setAttribute("aria-selected",k===cat?"true":"false");
+    t.addEventListener("click",function(){cat=k;[].forEach.call(tabs.children,function(x){x.setAttribute("aria-selected",x===t?"true":"false");});render();});
+    tabs.appendChild(t);
+  });
+  function render(){
+    dishes.innerHTML="";
+    var list=MENU[cat].filter(function(x){return (!fH.checked||x.h)&&(!fV.checked||x.v);});
+    if(!list.length){var e=document.createElement("p");e.className="empty";e.textContent="Nothing in this section matches. Try another tab or clear a filter.";dishes.appendChild(e);return;}
+    list.forEach(function(x){
+      var el=document.createElement("div");el.className="dish";
+      el.innerHTML="<h4><span></span></h4><p></p>";
+      el.querySelector("span").textContent=x.n;
+      if(x.h){var a=document.createElement("span");a.className="tag h";a.textContent="House specialty";el.querySelector("h4").appendChild(a);}
+      if(x.v){var b=document.createElement("span");b.className="tag v";b.textContent="Vegetarian";el.querySelector("h4").appendChild(b);}
+      el.querySelector("p").textContent=x.d;dishes.appendChild(el);
+    });
+  }
+  fH.addEventListener("change",render);fV.addEventListener("change",render);
+  render();
+})();
+</script>
+</body>
+</html>
