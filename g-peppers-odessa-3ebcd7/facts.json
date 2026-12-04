@@ -1,0 +1,48 @@
+{
+  "name": "G. Peppers Grill & Tavern",
+  "niche": "restaurants",
+  "city": "Odessa, FL",
+  "website": "http://gpeppers.com/",
+  "tagline": "Odessa's neighborhood tavern, from scratch.",
+  "subhead": "Homemade soups, desserts and scratch-sauce wings at the end of The Village Shoppes on Gunn Highway. Treating guests like family for 20 years.",
+  "about": "A neighborhood tavern that treats every guest like family.",
+  "story": "G. Peppers sits at the end of The Village Shoppes of Keystone on Gunn Highway, and Odessa has known about it for years. The kitchen is built on consistency: soups and desserts made in-house, wing sauces made to order, and specials that change every week starting Thursday. Two decades in, the idea is the same as day one: good food, attentive service, a relaxed room, and guests treated like family.",
+  "phone": "(813) 920-3439",
+  "email": "kathe@gpeppers.com",
+  "address": "8745 Gunn Hwy, Odessa, FL 33556",
+  "hours": {"Tue-Wed": "11am-7pm", "Thu-Sat": "11am-8pm", "Sun-Mon": "Closed"},
+  "areas": ["Odessa", "Keystone", "Citrus Park", "Westchase", "Lutz", "Gunn Highway"],
+  "services": [
+    {"name": "Apps & \"Best Wings\"", "desc": "Wings made to order with scratch sauces, plus the starters regulars order every time.", "points": ["10 wings $16 | 20 for $30 | 50 for $70", "Mary Beth's Potato Skins $14", "Peel & eat Pacific tiger shrimp"]},
+    {"name": "Sandwiches", "desc": "Served with homemade chips, potato salad or cole slaw.", "points": ["G. Peppers Reubens $12 / $14", "Hot Pressed Cuban $14", "Muffuletta with homemade olive salad $16"]},
+    {"name": "Chefy's Homemade Soups & Salads", "desc": "Soups made in-house, and salads with your choice of grilled or blackened toppings.", "points": ["Soup: cup $4, bowl $6", "Chef, Caesar or Greek $15", "Add tilapia or shrimp $19"]},
+    {"name": "Weekly specials", "desc": "New specials every week, starting Thursday, like a Cali-Cobb Quesadilla or a French Dip with garlic parmesan fries.", "points": ["Starts every Thursday", "Changes weekly", "Posted here and on Instagram"]},
+    {"name": "Homemade desserts", "desc": "Desserts made in-house and always changing. Ask your server what's out today.", "points": ["Made in-house", "Ever-changing", "Save room"]}
+  ],
+  "process": [
+    {"title": "Find us on Gunn Hwy", "desc": "At the end of The Village Shoppes of Keystone, 8745 Gunn Hwy."},
+    {"title": "Check the specials", "desc": "New ones every Thursday."},
+    {"title": "Come hungry", "desc": "Open Tuesday to Saturday from 11am."}
+  ],
+  "rating": 4.5,
+  "review_count": 650,
+  "review_source": "Google",
+  "highlights": [
+    "A true neighborhood spot with regulars who keep coming back",
+    "Homemade soups, desserts and weekly specials",
+    "Attentive, friendly service",
+    "Wings with sauces made from scratch"
+  ],
+  "stats": [
+    {"num": "20", "label": "years serving Odessa"},
+    {"num": "4.5", "label": "Google rating"},
+    {"num": "650", "label": "Google reviews"}
+  ],
+  "faqs": [
+    {"q": "When are you open?", "a": "Tuesday and Wednesday 11am-7pm, Thursday to Saturday 11am-8pm. Closed Sunday and Monday."},
+    {"q": "When do the weekly specials start?", "a": "Every Thursday."},
+    {"q": "Where exactly are you?", "a": "8745 Gunn Hwy, Odessa, at the end of The Village Shoppes of Keystone."}
+  ],
+  "gallery": ["The dining room", "Wings with scratch sauces", "This week's special"],
+  "cta": "See the menu"
+}

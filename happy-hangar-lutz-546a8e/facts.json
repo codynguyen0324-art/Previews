@@ -1,0 +1,53 @@
+{
+  "name": "The Happy Hangar Cafe",
+  "niche": "restaurants",
+  "city": "Lutz, FL",
+  "website": "http://www.thehappyhangar.com/",
+  "owner_name": "Keith Carver",
+  "tagline": "Breakfast and lunch on the runway at Tampa North.",
+  "subhead": "A hometown cafe at the Tampa North Flight Center in Lutz. Watch planes take off from the wraparound porch, order breakfast any time we're open, and take a biplane ride after lunch.",
+  "about": "A hometown restaurant for pilots and drive-in guests alike.",
+  "story": "Owner Keith Carver wanted a hometown restaurant at the Tampa North Flight Center that welcomed pilots and drive-in guests alike. The result is a family-friendly cafe with a wraparound porch, a front-row view of the runway, and breakfast served all day. Keith is also a pilot: when he isn't at the cafe, he's flying guests in an open-cockpit Super Stearman biplane.",
+  "phone": "(813) 973-3703",
+  "address": "4241 Birdsong Blvd, Lutz, FL 33559",
+  "hours": {
+    "Every day": "7am-2pm",
+    "Breakfast": "Served all day",
+    "Biplane rides": "By appointment, walk-ups welcome"
+  },
+  "areas": ["Lutz", "Wesley Chapel", "Land O' Lakes", "New Tampa", "The Grove area", "Tampa North Aero Park"],
+  "services": [
+    {"name": "Breakfast, all day", "desc": "Breakfast from 7am until close, every day of the week. Guests often call out the corned beef hash.", "points": ["Served all day", "Open daily 7am-2pm", "Inside or on the porch"]},
+    {"name": "Lunch", "desc": "The sandwiches and wings the cafe is known for, with homemade cut fries.", "points": ["Cuban sandwich", "Reuben", "Wings and burgers"]},
+    {"name": "To-go orders", "desc": "Call ahead and pick it up on your way to the airfield or the office.", "points": ["Call (813) 973-3703", "Breakfast or lunch", "Quick pickup"]},
+    {"name": "Private room", "desc": "A private room for meetings, business lunches, birthdays and gatherings.", "points": ["Meetings and gatherings", "Call to book your event", "Runway views"]},
+    {"name": "Super Stearman biplane rides", "desc": "Open-cockpit flights with pilot Keith Carver in a 400+ HP Super Stearman, from a quick hop to a two-hour beach flight.", "points": ["10 min $100 | 20 min $174 | 30 min $225", "1 hour $300 | 2-hour beach flight $600", "Book with Keith: (813) 417-1454"]}
+  ],
+  "process": [
+    {"title": "Drive in or fly in", "desc": "We're off I-75 and SR 54 near The Grove, on Tampa North airfield (X39)."},
+    {"title": "Grab a porch table", "desc": "Watch planes take off and land while you eat. Keep kids close: it's an active airport."},
+    {"title": "Stay for a flight", "desc": "Ask about a biplane ride. Best booked ahead, walk-ups welcome."}
+  ],
+  "rating": 4.5,
+  "review_count": 1260,
+  "review_source": "Google",
+  "highlights": [
+    "Watching the planes is the reason many guests come back",
+    "Friendly, welcoming staff",
+    "Big portions at fair prices",
+    "Burgers, wings and homemade fries get frequent mentions"
+  ],
+  "stats": [
+    {"num": "4.5", "label": "Google rating"},
+    {"num": "1,260", "label": "Google reviews"},
+    {"num": "7 days", "label": "a week, 7am-2pm"}
+  ],
+  "faqs": [
+    {"q": "Is breakfast served all day?", "a": "Yes. Breakfast is served all day, every day we're open (7am-2pm)."},
+    {"q": "Can I bring the kids?", "a": "Absolutely, it's family friendly. We're on an active airport, so please keep children close and away from the taxiway and runway."},
+    {"q": "How do I book a biplane ride?", "a": "Call Keith at (813) 417-1454. Flights are best arranged ahead, but walk-ups are welcome."},
+    {"q": "Can I fly in?", "a": "Yes. We're at Tampa North (FAA X39), runway 14/32, CTAF 123.05."}
+  ],
+  "gallery": ["The runway view from the porch", "Breakfast served all day", "The Super Stearman biplane"],
+  "cta": "Call to order"
+}

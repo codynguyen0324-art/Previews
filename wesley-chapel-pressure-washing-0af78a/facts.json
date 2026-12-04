@@ -1,0 +1,55 @@
+{
+  "name": "Wesley Chapel Pressure Washing",
+  "niche": "pressure washing",
+  "city": "Wesley Chapel, FL",
+  "founded": 1999,
+  "owner_name": "Jose Delgado",
+  "tagline": "One owner, on every job, since 1999.",
+  "subhead": "House washing, driveways, lanais, screen enclosures, roofs and paver sealing across Wesley Chapel, New Tampa and Land O' Lakes. Jose does the work himself.",
+  "about": "Owner-operated pressure washing for Pasco, Hillsborough and Pinellas homes.",
+  "story": "Jose Delgado has been pressure cleaning homes since 1999. He lives in New Tampa and still shows up to every job himself, on time and ready to work. A lot of his customers have used him for years, some every month, and many found him through a neighbor.",
+  "phone": "(813) 433-6015",
+  "email": "contact@wesleychapelpressurewashing.com",
+  "address": "Wesley Chapel, FL",
+  "areas": ["Wesley Chapel", "New Tampa", "Seven Oaks", "Meadow Pointe", "Tampa Palms", "Hunters Green", "Cory Lake Isles", "Land O' Lakes", "Lutz", "Odessa", "Zephyrhills", "Dade City"],
+  "website": "https://wesleychapelpressurewashing.com/",
+  "photos": [
+    {"url": "https://wesleychapelpressurewashing.com/index_html_files/569.jpg", "alt": "Jose sealing a brick paver driveway in front of a two-car garage"},
+    {"url": "https://wesleychapelpressurewashing.com/index_html_files/554.jpg", "alt": "Wood privacy fence, half cleaned, showing the difference"},
+    {"url": "https://wesleychapelpressurewashing.com/index_html_files/588.jpg", "alt": "Pool deck inside a screen enclosure being cleaned"},
+    {"url": "https://wesleychapelpressurewashing.com/index_html_files/534.jpg", "alt": "Jose Delgado, owner and operator"}
+  ],
+  "services": [
+    {"name": "House washing", "desc": "Exterior walls, trim and soffits cleaned with soft, low-pressure washing so stucco and paint come back clean without damage.", "points": ["Exterior home wash", "Trim and soffit soft cleaning", "Gutter cleaning and whitening"], "photo": "https://wesleychapelpressurewashing.com/index_html_files/534.jpg"},
+    {"name": "Driveways and walkways", "desc": "Oak stains, mildew and tire marks lifted off concrete and pavers, the kind of thing an HOA notices.", "points": ["Driveways and sidewalks", "Walkways and patios", "Concrete cleaning and sealing"], "photo": "https://wesleychapelpressurewashing.com/index_html_files/554.jpg"},
+    {"name": "Lanais and screen enclosures", "desc": "Pool decks, lanai floors and two-story screen cages cleaned so the whole backyard looks new again.", "points": ["Pool decks and lanai areas", "Screen enclosures", "Patio areas"], "photo": "https://wesleychapelpressurewashing.com/index_html_files/588.jpg"},
+    {"name": "Paver cleaning and sealing", "desc": "Pavers cleaned, then sealed for that wet-look shine and protection from fading and stains.", "points": ["Paver driveways and pool decks", "Sealer applied by Jose himself", "Protects against fading and staining"], "photo": "https://wesleychapelpressurewashing.com/index_html_files/569.jpg"},
+    {"name": "Roofs and fences", "desc": "Roof cleaning plus vinyl and wood fences brought back from green or grey.", "points": ["Roof cleaning", "Vinyl fence cleaning", "Wood fence cleaning"], "photo": "https://wesleychapelpressurewashing.com/index_html_files/554.jpg"}
+  ],
+  "process": [
+    {"title": "Call or email Jose", "desc": "Tell him what needs cleaning: house, driveway, lanai, pavers."},
+    {"title": "Free estimate", "desc": "You get a straight price for the job, no pressure."},
+    {"title": "Jose does the work", "desc": "The owner shows up on time and does the job himself."}
+  ],
+  "rating": 4.7,
+  "review_count": 96,
+  "review_source": "Google",
+  "highlights": [
+    "Customers say Jose shows up on time and communicates well",
+    "Repeat customers who have used him for years, some monthly",
+    "Prices people describe as reasonable for the quality",
+    "Careful, detail-minded work on lanais and pavers"
+  ],
+  "stats": [
+    {"num": "1999", "label": "pressure cleaning since"},
+    {"num": "4.7", "label": "Google rating, 96 reviews"},
+    {"num": "1", "label": "owner on every job"}
+  ],
+  "faqs": [
+    {"q": "Who actually does the work?", "a": "Jose Delgado, the owner. He's been pressure cleaning homes since 1999."},
+    {"q": "Which areas do you cover?", "a": "Wesley Chapel, New Tampa, Land O' Lakes, Lutz, Odessa, Zephyrhills, Dade City and nearby, across Pasco, Hillsborough and Pinellas."},
+    {"q": "Do you seal pavers too?", "a": "Yes. Pavers are cleaned first, then sealed to protect them from fading and staining."},
+    {"q": "Are you licensed and insured?", "a": "Yes, Jose is licensed and insured."}
+  ],
+  "cta": "Get a free estimate"
+}
