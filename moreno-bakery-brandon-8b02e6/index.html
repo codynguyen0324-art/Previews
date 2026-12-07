@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moreno Bakery · Cuban bread, pastries and cakes in Brandon, FL</title>
+<meta name="description" content="Old-fashioned Cuban-American bakery on W. Brandon Blvd: Cuban bread, guava pastries, custom cakes, hot lunch and catering trays. Concept preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f9f9;
+  --paper-2:#e6f0f2;
+  --ink:#2b1e15;
+  --ink-soft:#5d4a3b;
+  --awning:#11627a;
+  --awning-deep:#0b4656;
+  --guava:#c93c62;
+  --guava-soft:#f6d5dc;
+  --crust:#7f4d1d;
+  --rule:#d5e2e4;
+  --white:#ffffff;
+  --r:14px;
+  --step--1:clamp(.86rem,.82rem + .2vw,.95rem);
+  --step-0:clamp(1rem,.96rem + .2vw,1.1rem);
+  --step-1:clamp(1.2rem,1.1rem + .5vw,1.45rem);
+  --step-2:clamp(1.55rem,1.3rem + 1.2vw,2.2rem);
+  --step-3:clamp(2.1rem,1.6rem + 2.4vw,3.6rem);
+  --step-4:clamp(2.7rem,1.9rem + 4vw,5.2rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--step-0)/1.6 "Karla",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--awning)}
+h1,h2,h3{font-family:"Gloock",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:var(--step-3)}
+h3{font-size:var(--step-1)}
+p{margin:0 0 1em;max-width:62ch}
+.num{font-variant-numeric:tabular-nums}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.eyebrow{font-size:var(--step--1);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crust);margin-bottom:.8em}
+
+/* open strip */
+.strip{background:var(--awning-deep);color:#e8f3f5;font-size:var(--step--1);padding:12px 0}
+.strip .wrap{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.strip a{color:#fff;font-weight:700;text-decoration:none}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#9bb7bd;margin-right:8px;vertical-align:1px}
+.dot.on{background:#7ee0a0;box-shadow:0 0 0 4px rgb(126 224 160 / .2)}
+
+/* masthead */
+.mast{position:sticky;top:0;z-index:20;background:rgb(246 249 249 / .96);border-bottom:1px solid var(--rule)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.mast img{height:46px;width:auto}
+.mast nav{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:flex-end}
+.mast nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:var(--step--1);padding:6px 2px;border-bottom:2px solid transparent;transition:border-color .2s}
+.mast nav a:hover{border-color:var(--guava)}
+@media (max-width:720px){.mast nav a:not(.keep){display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--ink)}
+.hero-img{width:100%;height:min(78vh,640px);min-height:440px;object-fit:cover;object-position:38% 40%}
+.hero-copy{position:absolute;inset:auto 0 0 0;padding:0 0 clamp(28px,6vw,64px)}
+.hero-copy .wrap{display:flex;justify-content:flex-end}
+.hero-card{background:var(--paper);border-radius:var(--r);padding:clamp(20px,3vw,34px);max-width:520px;box-shadow:0 18px 50px rgb(20 10 5 / .28)}
+.hero h1{font-size:var(--step-4);margin-bottom:.15em}
+.hero h1 span{display:block;font-size:var(--step-1);color:var(--awning);margin-top:.25em;letter-spacing:0}
+.hero p{color:var(--ink-soft);margin-bottom:1.2em}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,background-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-guava{background:var(--guava);color:#fff}
+.btn-guava:hover{background:#b0304f}
+.btn-line{border:2px solid var(--awning);color:var(--awning)}
+.btn-line:hover{background:var(--awning);color:#fff}
+@media (max-width:720px){
+  .hero-img{height:56vh;min-height:300px;object-position:30% 30%}
+  .hero-copy{position:static;padding:0;background:var(--paper)}
+  .hero-card{border-radius:0;box-shadow:none;max-width:none;padding:26px 0 30px}
+  .hero-copy .wrap{display:block}
+}
+
+/* rating line */
+.stars{border-block:1px solid var(--rule);background:var(--white);padding:16px 0}
+.stars .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-size:var(--step--1)}
+.stars b{font-family:"Gloock",serif;font-size:var(--step-1);font-weight:400;color:var(--ink)}
+.pip{color:#e0a325;letter-spacing:2px}
+
+/* in the case */
+.case{padding:clamp(56px,8vw,104px) 0 clamp(40px,5vw,64px)}
+.case-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.case-head p{color:var(--ink-soft)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,260px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 16px 18px;margin-top:18px;scrollbar-width:thin}
+@media (min-width:1212px){.rail{padding-inline:calc((100vw - 1180px)/2)}}
+.pastry{scroll-snap-align:start;background:var(--white);border-radius:var(--r);overflow:hidden;border:1px solid var(--rule);transition:transform .25s}
+.pastry:hover{transform:rotate(-1deg) translateY(-4px)}
+.pastry img{aspect-ratio:482/400;object-fit:cover;width:100%}
+.pastry div{padding:12px 14px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.pastry strong{font-weight:700;line-height:1.3}
+.pastry span{color:var(--guava);font-weight:700}
+
+/* bread */
+.bread{background:var(--awning);color:#eef6f7;padding:clamp(56px,8vw,110px) 0}
+.bread .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.bread .eyebrow{color:#f3c9d3}
+.bread h2{color:#fff}
+.bread p{color:#d9eaed}
+.bread figure{margin:0;position:relative}
+.bread figure img{border-radius:var(--r);width:100%;aspect-ratio:482/400;object-fit:cover}
+.bread figcaption{font-size:var(--step--1);color:#bcd7dc;margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.facts div{border-top:2px solid #f3c9d3;padding-top:10px}
+.facts b{display:block;font-family:"Gloock",serif;font-weight:400;font-size:var(--step-2);color:#fff;line-height:1}
+.facts small{color:#cfe3e7;font-size:var(--step--1)}
+@media (max-width:820px){.bread .wrap{grid-template-columns:1fr}}
+
+/* lunch */
+.lunch{padding-block:clamp(56px,8vw,110px)}
+.lunch-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:24px}
+.plate{grid-column:span 4;position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink)}
+.plate img{width:100%;aspect-ratio:482/400;object-fit:cover;transition:transform .5s}
+.plate:hover img{transform:scale(1.04)}
+.plate p{position:absolute;left:12px;bottom:12px;margin:0;background:var(--paper);padding:6px 12px;border-radius:999px;font-weight:700;font-size:var(--step--1)}
+.board{grid-column:span 4;background:var(--ink);color:#f7ecdc;border-radius:var(--r);padding:22px 22px 14px}
+.board h3{color:#fff}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed rgb(247 236 220 / .25)}
+.board li:last-child{border:0}
+.board small{display:block;color:#cdb9a2;margin-top:10px;font-size:var(--step--1)}
+@media (max-width:900px){.plate,.board{grid-column:span 6}}
+@media (max-width:600px){.plate,.board{grid-column:1/-1}}
+
+/* planner */
+.planner{background:var(--paper-2);padding:clamp(56px,8vw,110px) 0;border-block:1px solid var(--rule)}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);margin-top:26px;align-items:start}
+@media (max-width:860px){.pl{grid-template-columns:1fr}}
+.ctrl{background:var(--white);border-radius:var(--r);padding:24px;border:1px solid var(--rule)}
+.ctrl label{font-weight:700;display:block;margin-bottom:6px}
+.count{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.count output{font-family:"Gloock",serif;font-size:var(--step-3);color:var(--guava);line-height:1}
+input[type=range]{width:100%;accent-color:var(--guava);height:32px}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.kinds button{font:inherit;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;transition:border-color .2s,background-color .2s;line-height:1.3}
+.kinds button b{display:block}
+.kinds button small{color:var(--ink-soft)}
+.kinds button[aria-pressed=true]{border-color:var(--guava);background:var(--guava-soft)}
+.kinds button:focus-visible,.chips button:focus-visible,.btn:focus-visible{outline:3px solid var(--awning);outline-offset:2px}
+.ticket{background:var(--white);border-radius:var(--r);border:1px solid var(--rule);overflow:hidden}
+.ticket-top{display:flex;gap:16px;align-items:center;padding:18px 22px;background:var(--ink);color:#fff}
+.ticket-top img{width:72px;height:72px;border-radius:10px;object-fit:cover}
+.ticket-top p{margin:0;color:#e9dccb;font-size:var(--step--1)}
+.ticket-top strong{display:block;font-family:"Gloock",serif;font-weight:400;font-size:var(--step-1);color:#fff}
+.ticket ol{list-style:none;margin:0;padding:8px 22px}
+.ticket li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ticket li small{grid-column:1/-1;color:var(--ink-soft);font-size:var(--step--1)}
+.ticket li span{font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px 22px;background:var(--guava-soft)}
+.total b{font-family:"Gloock",serif;font-weight:400;font-size:var(--step-2)}
+.ticket-foot{padding:16px 22px 20px;font-size:var(--step--1);color:var(--ink-soft)}
+.ticket-foot p{margin-bottom:.8em}
+
+/* menu finder */
+.finder{padding-block:clamp(56px,8vw,110px)}
+.find-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 8px}
+.find-bar input{font:inherit;flex:1 1 260px;padding:13px 16px;border-radius:999px;border:2px solid var(--rule);background:var(--white);color:var(--ink)}
+.find-bar input:focus{outline:none;border-color:var(--awning)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:var(--step--1);font-weight:700;padding:8px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--white);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--awning);border-color:var(--awning);color:#fff}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px;margin-top:18px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.item em{display:block;font-style:normal;font-size:var(--step--1);color:var(--ink-soft)}
+.item span{font-weight:700;white-space:nowrap;color:var(--crust)}
+.none{color:var(--ink-soft);padding:14px 0}
+.finder-note{font-size:var(--step--1);color:var(--ink-soft);margin-top:16px}
+
+/* cakes band */
+.cakes{background:var(--ink);color:#f5eadb;padding:clamp(56px,8vw,100px) 0}
+.cakes .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.cakes h2{color:#fff}
+.cakes p{color:#dccbb6}
+.cakes img{border-radius:var(--r);width:100%;height:100%;object-fit:cover;aspect-ratio:482/400}
+.cakes a{color:#f7c2cf}
+@media (max-width:860px){.cakes .wrap{grid-template-columns:1fr 1fr}.cakes .txt{grid-column:1/-1}}
+
+/* story */
+.story{padding-block:clamp(56px,8vw,110px)}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.story img{border-radius:var(--r);width:100%}
+.story blockquote{margin:22px 0 0;padding:4px 0 4px 18px;border-left:4px solid var(--guava);font-family:"Gloock",serif;font-size:var(--step-1);line-height:1.3}
+.story cite{display:block;font:400 var(--step--1)/1.4 "Karla",sans-serif;color:var(--ink-soft);margin-top:8px;font-style:normal}
+@media (max-width:820px){.story .wrap{grid-template-columns:1fr}}
+
+/* praise */
+.praise{background:var(--white);border-block:1px solid var(--rule);padding:clamp(48px,7vw,90px) 0}
+.praise ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.praise li{border-top:3px solid var(--awning);padding-top:12px}
+.praise li b{display:block;font-family:"Gloock",serif;font-weight:400;font-size:var(--step-1);margin-bottom:4px}
+.praise li p{color:var(--ink-soft);font-size:var(--step--1);margin:0}
+@media (max-width:860px){.praise ul{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.praise ul{grid-template-columns:1fr}}
+
+/* visit */
+.visit{padding-block:clamp(56px,8vw,110px)}
+.visit .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,64px);align-items:start}
+.visit img{border-radius:var(--r);width:100%;aspect-ratio:3/2;object-fit:cover}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 14px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--rule)}
+.hours td+td{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--guava)}
+.visit address{font-style:normal;margin-bottom:14px}
+@media (max-width:820px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--awning-deep);color:#cfe3e7;font-size:var(--step--1);padding-block:28px}
+footer p{max-width:none;margin:0 0 .4em}
+footer a{color:#fff}
+
+/* reveal */
+.rise{transform:translateY(26px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.rise.in{transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise{transform:none;transition:none}
+  .pastry,.pastry:hover,.plate img,.plate:hover img,.btn,.btn:hover{transition:none;transform:none}
+}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Moreno Bakery · Cuban bread, pastries and cakes in Brandon, FL an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+
+<div class="strip" role="status">
+  <div class="wrap">
+    <span><span class="dot" id="dot"></span><span id="openline">Mon-Sat 7 am to 7 pm, Sun 9 am to 4 pm</span></span>
+    <span>737 W. Brandon Blvd &middot; <a href="tel:+18136890320">813-689-0320</a></span>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap">
+    <a href="#top" aria-label="Moreno Bakery, back to top"><img src="https://morenobakery.com/images/MorenoBakeryLogo.png" alt="Moreno Bakery logo" width="160" height="46"></a>
+    <nav aria-label="Sections">
+      <a href="#case">Pastries</a>
+      <a href="#lunch">Lunch</a>
+      <a href="#planner" class="keep">Party planner</a>
+      <a href="#menu" class="keep">Menu</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="hero-img" src="https://morenobakery.com/images/slide_img1.jpg" alt="A smiling girl leaning over a tray of brightly iced cookies at Moreno Bakery" width="1920" height="748" fetchpriority="high">
+  <div class="hero-copy">
+    <div class="wrap">
+      <div class="hero-card">
+        <h1>Moreno Bakery<span>An old-fashioned Cuban-American bakery in Brandon</span></h1>
+        <p>Cuban bread baked the long way every day, guava pastries, custom cakes, and a hot lunch counter. Unique, handmade, perfect.</p>
+        <div class="btns">
+          <a class="btn btn-guava" href="#planner">Plan a party order</a>
+          <a class="btn btn-line" href="tel:+18136890320">Call 813-689-0320</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stars">
+  <div class="wrap">
+    <span><b class="num">4.5</b> <span class="pip" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span> from <strong class="num">8,196</strong> Google reviews</span>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Moreno+Bakery+737+W+Brandon+Blvd+Brandon+FL">Read them on Google</a>
+    <span>Open 7 days &middot; closed only 4 holidays a year</span>
+  </div>
+</div>
+
+<section class="case" id="case">
+  <div class="wrap case-head rise">
+    <div>
+      <p class="eyebrow">In the case today</p>
+      <h2>Full cases. Swipe through a few.</h2>
+    </div>
+    <p>Posted prices, each. Turnovers come full size every day and miniature for parties.</p>
+  </div>
+  <div class="rail" tabindex="0" aria-label="Pastries, scrolls sideways">
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery18.jpg" alt="Flaky guava and cheese turnovers" width="482" height="400" loading="lazy"><div><strong>Guava &amp; cheese turnover</strong><span class="num">$3.50</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery12.jpg" alt="Cream horns filled with cream in the bakery case" width="482" height="400" loading="lazy"><div><strong>Cream horn</strong><span class="num">$3.50</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/Cupcakes.jpg" alt="Cupcakes piled high with whipped cream and cherries" width="1008" height="672" loading="lazy"><div><strong>Black Forest cupcake</strong><span class="num">$5.00</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery26.jpg" alt="A tray of cannoli" width="482" height="400" loading="lazy"><div><strong>Mini cannoli</strong><span class="num">$2.85</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery101.jpg" alt="Golden guava rounds fresh from the oven" width="482" height="400" loading="lazy"><div><strong>Guava round</strong><span class="num">ask</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery70.jpg" alt="A slice of napoleon with layers of pastry and custard" width="482" height="400" loading="lazy"><div><strong>Napoleon</strong><span class="num">$3.50</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery110.jpg" alt="Tortica de Moron shortbread cookies" width="482" height="400" loading="lazy"><div><strong>Tortica de Moron</strong><span class="num">$3.00</span></div></article>
+    <article class="pastry"><img src="https://morenobakery.com/images/gallery/gallery77.jpg" alt="A tres leches cake" width="482" height="400" loading="lazy"><div><strong>Tres leches</strong><span class="num">ask</span></div></article>
+  </div>
+</section>
+
+<section class="bread">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">The bread</p>
+      <h2>Five hours, two rises, one palmetto leaf.</h2>
+      <p>Jose Moreno was making Cuban bread by age 12 in his grandfather's bakery in Cuba. He still won't skip a step: a five-hour process with two rests, and a washed palmetto leaf down each loaf to make the natural split.</p>
+      <div class="facts">
+        <div><b class="num">$2</b><small>24-inch short Cuban bread</small></div>
+        <div><b class="num">85&cent;</b><small>Media noche roll</small></div>
+        <div><b class="num">$4</b><small>Buttered Cuban bread</small></div>
+      </div>
+    </div>
+    <figure class="rise">
+      <img src="https://morenobakery.com/images/gallery/gallery24.jpg" alt="Loaves of Cuban bread on a rack, each with a palmetto leaf along the top" width="482" height="400" loading="lazy">
+      <figcaption>Loaves of Cuban bread, palmetto leaf still on.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="lunch" id="lunch">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">The lunch counter</p>
+      <h2>Home-style plates, Tampa classics.</h2>
+      <p>Hot combos come with your choice of two sides: yellow rice, morro rice, yuca, maduros, collards and more. Soups change daily, so call and ask.</p>
+    </div>
+    <div class="lunch-grid">
+      <figure class="plate rise" style="margin:0"><img src="https://morenobakery.com/images/gallery/gallery34.jpg" alt="Ropa vieja dinner with yellow rice and black beans" width="482" height="400" loading="lazy"><p>Ropa vieja combo &middot; $18</p></figure>
+      <figure class="plate rise" style="margin:0"><img src="https://morenobakery.com/images/gallery/gallery27.jpg" alt="A pressed Cuban sandwich with ham, pork, salami, Swiss and pickles" width="482" height="400" loading="lazy"><p>9-inch Cuban &middot; $11.50</p></figure>
+      <div class="board rise">
+        <h3>Also on the line</h3>
+        <ul>
+          <li><span>Arroz con pollo combo</span><b class="num">$16</b></li>
+          <li><span>Roast pork in mojo combo</span><b class="num">$17</b></li>
+          <li><span>Oxtail combo</span><b class="num">$22</b></li>
+          <li><span>Shrimp enchilado combo</span><b class="num">$18</b></li>
+          <li><span>Ropa vieja sandwich</span><b class="num">$13</b></li>
+          <li><span>Ham croqueta</span><b class="num">$1.50</b></li>
+        </ul>
+        <small>Breakfast from 7: tostadas from $2.25, egg sandwich on Cuban bread $10.50.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="planner" id="planner">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">Party planner</p>
+      <h2>How much do I need for my crowd?</h2>
+      <p>Pick a headcount and the kind of get-together. The planner sizes Moreno's own cakes and catering trays to fit, using the "serves" numbers on the catering menu.</p>
+    </div>
+    <div class="pl">
+      <div class="ctrl rise">
+        <label for="guests">Guests</label>
+        <div class="count"><output id="gout" for="guests" class="num">25</output><span>people</span></div>
+        <input type="range" id="guests" min="6" max="200" step="1" value="25" aria-describedby="gout">
+        <div class="kinds" role="group" aria-label="Kind of party">
+          <button type="button" data-kind="coffee" aria-pressed="false"><b>Coffee &amp; pastries</b><small>Morning meeting, shower</small></button>
+          <button type="button" data-kind="lunch" aria-pressed="true"><b>Office lunch</b><small>Sandwich trays + cookies</small></button>
+          <button type="button" data-kind="dinner" aria-pressed="false"><b>Family dinner</b><small>Ropa vieja, rice, cake</small></button>
+          <button type="button" data-kind="cake" aria-pressed="false"><b>Just the cake</b><small>Birthday, graduation</small></button>
+        </div>
+      </div>
+      <div class="ticket rise" aria-live="polite">
+        <div class="ticket-top">
+          <img id="tkimg" src="https://morenobakery.com/images/gallery/gallery27.jpg" alt="" width="72" height="72">
+          <div><strong id="tktitle">Office lunch for 25</strong><p>Sized from Moreno's catering menu</p></div>
+        </div>
+        <ol id="lines"></ol>
+        <div class="total"><span>Starting from</span><b class="num" id="sum">$0</b></div>
+        <div class="ticket-foot">
+          <p>Uses the low end of each "serves" range so nobody goes hungry. Cakes are "starting at" prices; custom decorations and some flavors cost extra. Before tax.</p>
+          <div class="btns">
+            <a class="btn btn-guava" href="tel:+18136890320">Call to order</a>
+            <a class="btn btn-line" id="mailbtn" href="mailto:susan@morenobakery.com">Email Susan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="finder" id="menu">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">Menu finder</p>
+      <h2>Looking for something?</h2>
+    </div>
+    <div class="find-bar">
+      <input type="search" id="q" placeholder="Try guava, croqueta, key lime..." aria-label="Search the menu">
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Menu categories"></div>
+    <div class="items" id="items"></div>
+    <p class="finder-note">Prices as posted on morenobakery.com. Seasonal items come and go; call to check today's soups and pies.</p>
+  </div>
+</section>
+
+<section class="cakes">
+  <div class="wrap">
+    <div class="txt rise">
+      <p class="eyebrow" style="color:#f7c2cf">Cakes &amp; weddings</p>
+      <h2>Mix your own cake.</h2>
+      <p>Pick a cake, a filling and an icing: dulce de leche mousse, guava, pi&ntilde;a colada custard, Nutella buttercream. Heart-shaped up to a full sheet for 200.</p>
+      <p>Wedding cakes by appointment: <a href="mailto:susan@morenobakery.com">susan@morenobakery.com</a></p>
+    </div>
+    <img class="rise" src="https://morenobakery.com/images/gallery/gallery42.jpg" alt="A four-tier white wedding cake with blue ribbon and shell details" width="482" height="400" loading="lazy">
+    <img class="rise" src="https://morenobakery.com/images/gallery/gallery25.jpg" alt="An 8-inch marble mousse cake with chocolate drip and buttercream roses" width="482" height="400" loading="lazy">
+  </div>
+</section>
+
+<section class="praise">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">What 8,196 reviewers keep saying</p>
+      <h2>In our own words, not theirs.</h2>
+    </div>
+    <ul>
+      <li class="rise"><b>Moist, flavorful desserts</b><p>The sweets come up again and again, cakes and pastries most of all.</p></li>
+      <li class="rise"><b>Prices that feel fair</b><p>People are surprised how far their money goes here.</p></li>
+      <li class="rise"><b>Real home cooking</b><p>Lunch plates like ropa vieja with yellow rice win over first-timers.</p></li>
+      <li class="rise"><b>Kind people, long lines</b><p>The line moves, and the staff stay friendly through it.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <img class="rise" src="https://morenobakery.com/images/AboutUs.jpg" alt="Jose and Susan Moreno smiling under the blue awning of their bakery" width="900" height="721" loading="lazy">
+    <div class="rise">
+      <p class="eyebrow">Jose &amp; Susan</p>
+      <h2>From a boat in 1993 to Brandon Blvd.</h2>
+      <p>Jose left Cuba by boat in 1993, baked at La Segunda in Ybor, and met Susan in Tampa. They opened on Robertson Street in 2008, then moved 500 feet to today's bigger home at 737 W. Brandon Blvd in 2013.</p>
+      <blockquote>"We are a real, old-fashioned bakery, not a cupcake place."<cite>Susan Moreno, Tampa Bay Times, July 2013 (reprinted on morenobakery.com)</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="rise">
+      <p class="eyebrow">Visit</p>
+      <h2>Come hungry.</h2>
+      <address>737 W. Brandon Blvd., Brandon, FL 33511<br><a href="tel:+18136890320">813-689-0320</a> &middot; <a href="mailto:susan@morenobakery.com">susan@morenobakery.com</a></address>
+      <table class="hours" aria-label="Opening hours">
+        <tbody id="hrs">
+          <tr data-d="1"><td>Monday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:00 am - 7:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>9:00 am - 4:00 pm</td></tr>
+        </tbody>
+      </table>
+      <p>Closed New Year's Day, Easter Sunday, Thanksgiving and Christmas.</p>
+      <div class="btns">
+        <a class="btn btn-guava" href="https://www.google.com/maps/dir/?api=1&amp;destination=Moreno+Bakery+737+W+Brandon+Blvd+Brandon+FL+33511">Get directions</a>
+        <a class="btn btn-line" href="https://morenojobapp.com/">Join the team</a>
+      </div>
+    </div>
+    <img class="rise" src="https://morenobakery.com/images/MorenoOutside.jpg" alt="Moreno Bakery storefront with its blue metal awning on W. Brandon Blvd" width="1296" height="864" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Concept preview - not affiliated with Moreno Bakery until approved.</strong> Built from the bakery's own website, menu and photos, and its public Google listing.</p>
+    <p>Preview by Cody Nguyen, Wesley Chapel, FL &middot; <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ---------- open now (Eastern time) ---------- */
+  var HOURS={0:[9,16],1:[7,19],2:[7,19],3:[7,19],4:[7,19],5:[7,19],6:[7,19]};
+  function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return [mo,da];}
+  function holiday(y,mo,d,dow){
+    if(mo===1&&d===1)return "New Year's Day";
+    if(mo===12&&d===25)return "Christmas";
+    var e=easter(y);if(mo===e[0]&&d===e[1])return "Easter Sunday";
+    if(mo===11&&dow===4&&d>=22&&d<=28)return "Thanksgiving";
+    return "";
+  }
+  function fmt(h){var s=h>=12?"pm":"am",x=h%12||12;return x+" "+s;}
+  try{
+    var parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hour12:false,weekday:"short"}).formatToParts(new Date());
+    var p={};parts.forEach(function(x){p[x.type]=x.value;});
+    var dows={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},dow=dows[p.weekday];
+    var hr=parseInt(p.hour,10)%24+parseInt(p.minute,10)/60;
+    var y=+p.year,mo=+p.month,d=+p.day,hol=holiday(y,mo,d,dow),span=HOURS[dow];
+    var line=document.getElementById("openline"),dot=document.getElementById("dot");
+    if(hol){line.textContent="Closed today for "+hol+". Back tomorrow.";}
+    else if(hr>=span[0]&&hr<span[1]){dot.classList.add("on");line.textContent="Open now, until "+fmt(span[1])+" today";}
+    else if(hr<span[0]){line.textContent="Opens today at "+fmt(span[0]);}
+    else{var n=HOURS[(dow+1)%7];line.textContent="Closed now. Opens tomorrow at "+fmt(n[0]);}
+    var row=document.querySelector('#hrs tr[data-d="'+dow+'"]');if(row)row.classList.add("today");
+  }catch(e){}
+
+  /* ---------- party planner ---------- */
+  var IMG="https://morenobakery.com/images/gallery/";
+  function cover(n,packs){ /* cheapest mix of two pack sizes that serves at least n */
+    var s=packs[0],L=packs[1],best=null;
+    for(var k=0;k<=Math.ceil(n/L.serves);k++){
+      var rest=Math.max(0,n-k*L.serves),j=Math.ceil(rest/s.serves),cost=k*L.price+j*s.price;
+      if(!best||cost<best.cost||(cost===best.cost&&k+j<best.k+best.j))best={k:k,j:j,cost:cost};
+    }
+    var out=[];
+    if(best.k)out.push({q:best.k,label:L.label,price:best.k*L.price,note:L.note});
+    if(best.j)out.push({q:best.j,label:s.label,price:best.j*s.price,note:s.note});
+    return out;
+  }
+  var CAKES=[{max:10,label:"Heart-shaped cake",price:40,note:"Serves 8-10"},{max:14,label:'8" round cake',price:50,note:"Serves up to 14"},{max:30,label:"1/4 sheet cake",price:65,note:"Serves 25-30"},{max:85,label:"1/2 sheet cake",price:105,note:"Serves 60-85"},{max:200,label:"Full sheet cake",price:180,note:"Serves 150-200"}];
+  function cake(n){for(var i=0;i<CAKES.length;i++){if(n<=CAKES[i].max){var c=CAKES[i];return [{q:1,label:c.label,price:c.price,note:c.note+". Mix your own cake, filling and icing."}];}}return [];}
+  var SAND=[{serves:12,price:90,label:"Sandwich tray, small",note:"Cuban, media noche, turkey or ham & cheese. Serves 12-16"},{serves:40,price:270,label:"Sandwich tray, large",note:"Cuban, media noche, turkey or ham & cheese. Serves 40-50"}];
+  var ROPA=[{serves:8,price:45,label:"Ropa vieja, 3 lbs",note:"Serves 8-12"},{serves:13,price:75,label:"Ropa vieja, 5 lbs",note:"Serves 13-20"}];
+  var RICE=[{serves:8,price:21,label:"Yellow rice, 3 lbs",note:"Or congris or white rice. Serves 8-12"},{serves:13,price:35,label:"Yellow rice, 5 lbs",note:"Or congris or white rice. Serves 13-20"}];
+  var KINDS={
+    lunch:{t:"Office lunch",img:IMG+"gallery27.jpg",build:function(n){var c=Math.ceil(n/24);return cover(n,SAND).concat([{q:c,label:"Jumbo cookie tray",price:72*c,note:"24 cookies each: chocolate chunk, oatmeal raisin, tortica de Moron and more"}]);}},
+    coffee:{t:"Coffee & pastries",img:IMG+"gallery18.jpg",build:function(n){var pieces=n*2,t=Math.ceil(pieces/2/32),d=Math.ceil(pieces/2/35);return [{q:t,label:"Turnover tray",price:48*t,note:"32 mini guava, cheese and guava & cheese turnovers each"},{q:d,label:"Danish tray",price:60*d,note:"35 assorted mini danishes each. About 2 pieces per guest overall"}];}},
+    dinner:{t:"Family dinner",img:IMG+"gallery34.jpg",build:function(n){return cover(n,ROPA).concat(cover(n,RICE),cake(n));}},
+    cake:{t:"Party cake",img:IMG+"gallery25.jpg",build:function(n){return cake(n);}}
+  };
+  var kind="lunch",g=document.getElementById("guests"),go=document.getElementById("gout");
+  function money(x){return "$"+x.toLocaleString("en-US");}
+  function draw(){
+    var n=+g.value,K=KINDS[kind],rows=K.build(n),sum=0,html="";
+    go.textContent=n;
+    rows.forEach(function(r){sum+=r.price;html+="<li><b>"+r.q+" &times; "+r.label+"</b><span class='num'>"+money(r.price)+"</span><small>"+r.note+"</small></li>";});
+    document.getElementById("lines").innerHTML=html;
+    document.getElementById("sum").textContent=money(sum);
+    document.getElementById("tktitle").textContent=K.t+" for "+n;
+    var im=document.getElementById("tkimg");if(im.getAttribute("src")!==K.img)im.setAttribute("src",K.img);
+    var body="Hi Susan,\n\nI'd like to order for a "+K.t.toLowerCase()+" for "+n+" people:\n"+rows.map(function(r){return "- "+r.q+" x "+r.label;}).join("\n")+"\n\nDate and pickup time: \nMy phone: \n";
+    document.getElementById("mailbtn").href="mailto:susan@morenobakery.com?subject="+encodeURIComponent("Party order: "+K.t+" for "+n)+"&body="+encodeURIComponent(body);
+  }
+  g.addEventListener("input",draw);
+  document.querySelectorAll(".kinds button").forEach(function(b){b.addEventListener("click",function(){kind=b.dataset.kind;document.querySelectorAll(".kinds button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});draw();});});
+  draw();
+
+  /* ---------- menu finder ---------- */
+  var M=[
+   ["Pastries","Guava & cheese turnover","","$3.50"],["Pastries","Turnover","Apple, cherry, coconut, guava or quesito","$3.00"],["Pastries","Danish","Blueberry, cheese, cherry, guava & cheese","$3.50"],["Pastries","Cream horn","Bavarian cream or whipped cream","$3.50"],["Pastries","Eclair","","$3.50"],["Pastries","Napoleon","Dulce de leche or custard","$3.50"],["Pastries","Mini cannoli","","$2.85"],["Pastries","Elephant ear","Plain or chocolate dipped","$2.85"],["Pastries","Sticky bun","","$3.50"],["Pastries","Guava gooey butter cake","","$3.50"],["Pastries","Rainbow square","","$3.50"],["Pastries","Fudgy brownie with icing","","$3.50"],["Pastries","Rugelach","Each / per pound","$0.85 / $12"],["Pastries","Babka","Chocolate, raisin or raspberry, special order","$15.00"],
+   ["Breads","24\" short Cuban bread","","$2.00"],["Breads","Media noche roll","Each / half dozen","$0.85 / $5.10"],["Breads","Dinner rolls","One dozen","$7.50"],["Breads","Pan de queso","","$3.50"],["Breads","Buttered Cuban bread","","$4.00"],
+   ["Cookies","Tortica de Moron","","$3.00"],["Cookies","Black & white","","$3.50"],["Cookies","Pignoli","Each / per pound","$1.00 / $14"],["Cookies","Hungarian bowtie","Each / per pound","$0.75 / $14"],["Cookies","Linzer tart","Apricot or raspberry","$3.00"],["Cookies","Hamantashen","Apricot, cherry, guava","$3.00"],["Cookies","Custom iced cookie","","$4.25 and up"],["Cookies","Chocolate chip cookie cake","12-inch","$45.00"],
+   ["Cupcakes & cakes","Cannoli cupcake","","$6.00"],["Cupcakes & cakes","Piña colada cupcake","","$6.00"],["Cupcakes & cakes","Dulce de leche cupcake","","$5.00"],["Cupcakes & cakes","Red velvet cupcake","","$5.00"],["Cupcakes & cakes","Grab-n-go cupcake platter","13 personal cupcakes","$39.00"],["Cupcakes & cakes","Guava swirl cheesecake","Personal / 8-inch","$5 / $40"],["Cupcakes & cakes","Flan de queso","Mini / 6.5-inch","$3.50 / $10"],["Cupcakes & cakes","Cuban-style bread pudding","Slice / whole 6.5-inch","$3.50 / $10"],["Cupcakes & cakes","Pie, 5-inch","Key lime, pecan, sweet potato, coconut cream and more","$6.00"],["Cupcakes & cakes","Pie, 9-inch","By special order","$17.00"],
+   ["Gluten free","Almond horn","","$3.50"],["Gluten free","Guava almond cross","","$3.50"],["Gluten free","Pan de bono","","$3.00"],["Gluten free","Macaroons","Half pound","$7.00"],
+   ["Breakfast","Butter tostada","9-inch / 12-inch","$2.25 / $3.25"],["Breakfast","Cheese tostada","9-inch / 12-inch","$3.50 / $5.00"],["Breakfast","Ham & cheese tostada","9-inch","$6.50"],["Breakfast","Croqueta & cheese tostada","9-inch","$7.50"],["Breakfast","Breakfast egg sandwich","On 9-inch Cuban bread","$10.50"],["Breakfast","Cinnamon roll","","$3.00"],
+   ["Lunch","Cuban sandwich","9-inch, house-made pork","$11.50"],["Lunch","Media noche","8-inch, sweet egg bread","$11.50"],["Lunch","Ropa vieja sandwich","9-inch","$13.00"],["Lunch","Pork sandwich","9-inch, mojo","$13.00"],["Lunch","Italian BLT","9-inch, pesto mayo","$11.00"],["Lunch","Shrimp po'boy","","$15.00"],["Lunch","Ropa vieja combo","With two sides","$18.00"],["Lunch","Arroz con pollo combo","With two sides","$16.00"],["Lunch","Picadillo combo","With two sides","$18.00"],["Lunch","Mojo chicken combo","With two sides","$17.00"],["Lunch","Oxtail combo","With two sides","$22.00"],["Lunch","Garbanzo bean soup","Small / medium","$5 / $8"],["Lunch","Caldo gallego","Small / medium","$5 / $8"],
+   ["Savory bites","Ham croqueta","","$1.50"],["Savory bites","Meat pie","","$3.65"],["Savory bites","Chicken empanada","","$3.65"],["Savory bites","Spinach empanada","Vegetarian","$3.65"],["Savory bites","Stuffed potato","","$4.00"],["Savory bites","Deviled crab","","$4.00"]
+  ];
+  var cats=["All"];M.forEach(function(r){if(cats.indexOf(r[0])<0)cats.push(r[0]);});
+  var cat="Pastries",q=document.getElementById("q"),chips=document.getElementById("chips"),box=document.getElementById("items");
+  cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c;b.setAttribute("aria-pressed",c===cat?"true":"false");b.addEventListener("click",function(){cat=c;chips.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});list();});chips.appendChild(b);});
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function list(){
+    var t=q.value.trim().toLowerCase(),html="";
+    M.forEach(function(r){if((cat==="All"||r[0]===cat)&&(!t||(r[1]+" "+r[2]+" "+r[0]).toLowerCase().indexOf(t)>-1)){html+="<div class='item'><div>"+esc(r[1])+(r[2]?"<em>"+esc(r[2])+"</em>":"")+"</div><span class='num'>"+esc(r[3])+"</span></div>";}});
+    box.innerHTML=html||"<p class='none'>Nothing by that name on the posted menu. Call 813-689-0320 and ask, the cases change daily.</p>";
+  }
+  q.addEventListener("input",function(){if(q.value.trim()&&cat!=="All"){cat="All";chips.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x.textContent==="All"?"true":"false");});}list();});list();
+
+  /* ---------- reveal ---------- */
+  var els=document.querySelectorAll(".rise");
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches){els.forEach(function(e){e.classList.add("in");});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});},{rootMargin:"0px 0px -8% 0px"});els.forEach(function(e){io.observe(e);});}
+})();
+</script>
+</body>
+</html>
