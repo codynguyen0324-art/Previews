@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Havana Dreamers Cafe | Coffee & Cubans in Trinity, FL</title>
+<meta name="description" content="Cuban coffee, Tampa and Miami Cubans, breakfast and lunch all day at 3104 Town Ave in Trinity, FL. Concept preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d1814;
+  --ink-2:#3a302a;
+  --paper:#edf2ef;
+  --paper-2:#dce7e2;
+  --leche:#b98a5a;
+  --leche-deep:#8a6037;
+  --teal:#1c6f6c;
+  --teal-soft:#d3e6e3;
+  --line:#c3d2cb;
+  --muted:#4f5f58;
+  --r:14px;
+  --slab:"Alfa Slab One", Rockwell, Georgia, serif;
+  --sans:"Libre Franklin", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--slab);font-weight:400;line-height:1.05;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(2rem,5vw,3.4rem)}
+h3{font-size:1.35rem}
+p{margin:0 0 1em}
+.num{font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px 12px;z-index:50}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,4vw,40px)}
+.bar .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.bar .logo img{height:38px;width:auto}
+.bar nav{display:flex;gap:22px;font-weight:500;font-size:.95rem}
+.bar nav a{text-decoration:none;opacity:.85;transition:opacity .2s}
+.bar nav a:hover{opacity:1}
+.bar .call{background:var(--leche);color:var(--ink);font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap;transition:background .2s, transform .2s}
+.bar .call:hover{background:var(--paper);transform:translateY(-1px)}
+@media (max-width:760px){.bar nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:var(--paper);padding:clamp(28px,6vw,72px) clamp(16px,5vw,64px);overflow:hidden;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.25) saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,24,20,.15) 0%,rgba(29,24,20,.35) 45%,rgba(29,24,20,.88) 100%)}
+.hero .in{position:relative;z-index:1;max-width:760px}
+.status{display:inline-flex;align-items:center;gap:8px;background:rgba(246,239,227,.14);border:1px solid rgba(246,239,227,.35);padding:6px 14px;border-radius:999px;font-size:.92rem;font-weight:500;margin-bottom:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:#7fd1a8}
+.dot.closed{background:#e0a26a}
+.hero h1{font-size:clamp(3rem,11vw,7rem);line-height:.92}
+.hero .sub{font-size:clamp(1.05rem,2.4vw,1.3rem);margin:18px 0 26px;max-width:34ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;transition:transform .2s, background .2s, color .2s}
+.btn.solid{background:var(--paper);color:var(--ink)}
+.btn.solid:hover{background:var(--leche);transform:translateY(-2px)}
+.btn.ghost{border:2px solid var(--paper);color:var(--paper)}
+.btn.ghost:hover{background:var(--paper);color:var(--ink);transform:translateY(-2px)}
+
+/* sign band */
+.band{background:var(--leche);color:var(--ink);padding:18px 0;overflow:hidden;border-block:3px solid var(--ink)}
+.band ul{list-style:none;margin:0;padding:0 16px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-family:var(--slab);font-size:clamp(1rem,2.6vw,1.35rem)}
+.band li{display:flex;align-items:center;gap:34px}
+.band li+li::before{content:"";width:8px;height:8px;background:var(--ink);transform:rotate(45deg);margin-left:-21px;margin-right:-13px}
+
+/* cubans */
+.cubans{padding:clamp(64px,9vw,120px) clamp(16px,5vw,64px);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;max-width:1240px;margin:0 auto}
+.cubans figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--ink)}
+.cubans figure img{width:100%;height:100%;object-fit:cover;filter:brightness(1.2);transition:transform .8s ease}
+.cubans figure:hover img{transform:scale(1.04)}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--teal);margin-bottom:12px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.miami,.tampa{border-radius:var(--r);padding:18px}
+.miami{background:var(--paper-2)}
+.tampa{background:var(--teal);color:var(--paper)}
+.tampa small{color:#d7ebe8}
+.tampa .extra{color:var(--paper);text-decoration:underline;text-decoration-color:var(--leche);text-decoration-thickness:3px}
+.vs .p{font-family:var(--slab);font-size:1.6rem;margin:6px 0}
+.miami small{color:var(--muted)}
+.vs small{font-size:.9rem;line-height:1.45;display:block}
+.vs .extra{font-weight:700}
+@media (max-width:860px){.cubans{grid-template-columns:1fr}}
+
+/* ventanita */
+.ventanita{background:var(--ink);color:var(--paper);padding:clamp(64px,9vw,120px) clamp(16px,5vw,64px)}
+.ventanita .head{max-width:1200px;margin:0 auto 34px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.ventanita .head p{max-width:42ch;color:#d9cdbb;margin:0}
+.ventanita .kicker{color:var(--leche)}
+.win{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:600 .95rem var(--sans);background:transparent;color:var(--paper);border:1.5px solid #5a4d42;border-radius:999px;padding:9px 16px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tabs button:hover{border-color:var(--leche)}
+.tabs button[aria-selected="true"]{background:var(--leche);border-color:var(--leche);color:var(--ink)}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.item{display:flex;justify-content:space-between;align-items:start;gap:12px;text-align:left;background:#2a231e;color:var(--paper);border:1.5px solid transparent;border-radius:12px;padding:14px 16px;cursor:pointer;font:500 1rem/1.35 var(--sans);transition:border-color .2s, transform .2s, background .2s}
+.item:hover{border-color:var(--leche);transform:translateY(-2px)}
+.item small{display:block;color:#b9ab98;font-weight:400;font-size:.84rem;margin-top:4px}
+.item .pr{font-family:var(--slab);color:var(--leche);white-space:nowrap}
+.item.added{background:#33403d;border-color:var(--teal)}
+.breads{margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.92rem;color:#d9cdbb}
+.breads label{display:inline-flex;align-items:center;gap:6px;background:#2a231e;padding:6px 12px;border-radius:999px;cursor:pointer}
+.breads input{accent-color:var(--leche)}
+.tray{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:22px;position:sticky;top:76px}
+.tray h3{font-size:1.5rem;margin-bottom:12px}
+.tray ul{list-style:none;margin:0 0 14px;padding:0;max-height:300px;overflow:auto}
+.tray li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.tray li button{background:none;border:0;color:var(--muted);cursor:pointer;font-size:1.1rem;padding:2px 6px;border-radius:6px}
+.tray li button:hover{color:var(--ink);background:var(--paper-2)}
+.tray .empty{color:var(--muted);font-size:.95rem}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--slab);font-size:1.7rem;margin:6px 0 4px}
+.tray .note{font-size:.82rem;color:var(--muted);margin:0 0 16px}
+.tray .btn{display:block;text-align:center;background:var(--ink);color:var(--paper)}
+.tray .btn:hover{background:var(--teal)}
+@media (max-width:900px){.win{grid-template-columns:1fr}.tray{position:static}}
+
+/* photo row */
+.photos{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px;padding:10px;background:var(--paper)}
+.photos figure{margin:0;overflow:hidden;border-radius:10px;aspect-ratio:3/4;background:var(--ink)}
+.photos figure:nth-child(2){aspect-ratio:auto;position:relative}
+.photos figure:nth-child(2) img{position:absolute;inset:0}
+.photos img{width:100%;height:100%;object-fit:cover;filter:brightness(1.12);transition:transform .8s ease}
+.photos figure:hover img{transform:scale(1.05)}
+@media (max-width:700px){.photos{grid-template-columns:1fr 1fr}.photos figure:nth-child(2){grid-column:1/-1;aspect-ratio:16/10;order:-1}}
+
+/* reviews */
+.love{padding:clamp(64px,9vw,120px) clamp(16px,5vw,64px);max-width:1200px;margin:0 auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.score{display:flex;align-items:center;gap:18px;margin:18px 0}
+.score .big{font-family:var(--slab);font-size:clamp(4rem,10vw,6rem);line-height:1}
+.stars{color:var(--leche-deep);font-size:1.4rem;letter-spacing:2px}
+.score a{font-weight:700;color:var(--teal)}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.theme{background:var(--paper-2);border-radius:var(--r);padding:18px;transition:transform .25s}
+.theme:hover{transform:translateY(-3px)}
+.theme b{font-family:var(--slab);font-weight:400;font-size:1.15rem;display:block;margin-bottom:4px}
+.theme span{color:var(--muted);font-size:.93rem;line-height:1.45;display:block}
+@media (max-width:860px){.love{grid-template-columns:1fr}}
+@media (max-width:480px){.themes{grid-template-columns:1fr}}
+
+/* catering */
+.cater{position:relative;color:var(--paper);padding:clamp(80px,12vw,150px) clamp(16px,5vw,64px);background:var(--ink);overflow:hidden}
+.cater img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.3)}
+.cater::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,24,20,.92) 0%,rgba(29,24,20,.7) 55%,rgba(29,24,20,.3) 100%)}
+.cater .in{position:relative;z-index:1;max-width:560px}
+.cater .kicker{color:var(--leche)}
+.cater p{color:#e8dccb}
+.events{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px;padding:0;list-style:none}
+.events li{border:1.5px solid rgba(246,239,227,.5);border-radius:999px;padding:7px 14px;font-size:.93rem;font-weight:500}
+
+/* visit */
+.visit{padding:clamp(64px,9vw,120px) clamp(16px,5vw,64px);max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.visit figure{margin:0;border-radius:var(--r);overflow:hidden;background:var(--ink)}
+.visit figure img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:brightness(1.3)}
+.visit figcaption{background:var(--ink);color:#d9cdbb;font-size:.85rem;padding:10px 14px}
+.hours{width:100%;border-collapse:collapse;margin:18px 0 22px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--teal)}
+.addr{font-size:1.1rem;font-weight:500;margin-bottom:6px}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.perks li{background:var(--teal-soft);color:var(--teal);font-weight:600;font-size:.88rem;border-radius:999px;padding:6px 12px}
+.visit .btns .btn.solid{background:var(--ink);color:var(--paper)}
+.visit .btns .btn.solid:hover{background:var(--teal)}
+.visit .btns .btn.ghost{border-color:var(--ink);color:var(--ink)}
+.visit .btns .btn.ghost:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:860px){.visit{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#cbbfae;padding:44px clamp(16px,5vw,64px);font-size:.9rem}
+footer .in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer img{height:54px;width:auto;margin-bottom:10px}
+footer .concept{border-top:1px solid #3a302a;margin-top:22px;padding-top:18px;max-width:1200px;margin-inline:auto}
+
+/* motion: transform only, content is always visible */
+.rise{transform:translateY(26px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.rise.in-view{transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  .rise{transform:none}
+}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Havana Dreamers Cafe | Coffee &amp; Cubans in Trinity, FL an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+<a class="skip" href="#ventanita">Skip to the menu</a>
+
+<header class="bar">
+  <a class="logo" href="#top" aria-label="Havana Dreamers Cafe, top of page"><img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/Havana-Dreamers-White.png" alt="Havana Dreamers logo: a steaming coffee cup with the name in script" width="65" height="38"></a>
+  <nav aria-label="Sections">
+    <a href="#cubans">Cubans</a>
+    <a href="#ventanita">Menu</a>
+    <a href="#catering">Catering</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="call" href="tel:+17278077990">(727) 807-7990</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="https://www.havanadreamers.com/wp-content/uploads/2015/02/food-1.png" alt="Pressed Cuban sandwiches with a side of chips on a wooden table" width="2000" height="1333" fetchpriority="high">
+  <div class="in">
+    <div class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Breakfast and lunch served all day</span></div>
+    <h1>Havana Dreamers</h1>
+    <p class="sub">Coffee &amp; Cubans in Trinity. Pressed sandwiches, roast pork, guava pastries and cafe con leche, all day.</p>
+    <div class="btns">
+      <a class="btn solid" href="#ventanita">See the menu</a>
+      <a class="btn ghost" href="tel:+17278077990">Call to order</a>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-label="What people come for">
+  <ul>
+    <li>Tampa Cuban</li><li>Cafe con leche</li><li>Guava pastries</li><li>Outdoor seating</li><li>Free Wi-Fi</li>
+  </ul>
+</div>
+
+<section class="cubans" id="cubans">
+  <figure class="rise"><img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/cuban-sand-1.png" alt="A Cuban sandwich cut in half, pressed flat with melted Swiss cheese" width="1500" height="1000" loading="lazy"></figure>
+  <div class="rise">
+    <h2>Miami or Tampa?</h2>
+    <p style="margin-top:16px">Both are on the menu, both pressed to order. The difference is one slice.</p>
+    <div class="vs">
+      <div class="miami">
+        <h3>Miami Cuban</h3>
+        <div class="p num">$8.50</div>
+        <small>Roast pork, ham, Swiss, mustard, mayo and pickles.</small>
+      </div>
+      <div class="tampa">
+        <h3>Tampa Cuban</h3>
+        <div class="p num">$9.00</div>
+        <small>All of that, <span class="extra">plus salami</span>, the way Tampa has always made it.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ventanita" id="ventanita" aria-labelledby="vt">
+  <div class="head">
+    <div>
+      <h2 id="vt">Build your order, then call it in</h2>
+    </div>
+    <p>Tap anything to add it to your tray. Every sandwich comes on the bread you pick. When it looks right, call the cafe.</p>
+  </div>
+  <div class="win">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Menu sections" id="tabs"></div>
+      <div class="breads" id="breads" aria-label="Bread for sandwiches">
+        <span>Bread:</span>
+      </div>
+      <div class="items" id="items" role="tabpanel"></div>
+    </div>
+    <aside class="tray" aria-live="polite">
+      <h3>Your tray</h3>
+      <ul id="trayList"><li class="empty">Nothing yet. Start with a cafe con leche?</li></ul>
+      <div class="total"><span>Total</span><span class="num" id="total">$0.00</span></div>
+      <p class="note">Prices from the cafe's 2025 menu, before tax. This is a planner, not online ordering: call to place it.</p>
+      <a class="btn" href="tel:+17278077990">Call it in: (727) 807-7990</a>
+    </aside>
+  </div>
+</section>
+
+<div class="photos">
+  <figure class="rise"><img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/COFFEE.png" alt="A cup of coffee with a heart in the foam, beside coffee beans" width="600" height="780" loading="lazy"></figure>
+  <figure class="rise"><img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/CUBAN-FOOD.png" alt="Bowls of white rice, black beans and picadillo on a wooden table" width="667" height="1000" loading="lazy"></figure>
+  <figure class="rise"><img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/CUBANLONG.png" alt="Halves of a pressed sandwich stacked on a board" width="600" height="900" loading="lazy"></figure>
+</div>
+
+<section class="love" aria-labelledby="lv">
+  <div class="rise">
+    <h2 id="lv">A regular's kind of place</h2>
+    <div class="score">
+      <span class="big num">4.5</span>
+      <div>
+        <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <div class="num">from 1,083 Google reviews</div>
+        <a href="https://www.google.com/maps/search/Havana+Dreamers+Cafe+3104+Town+Ave+Trinity+FL" target="_blank" rel="noopener">Read them on Google</a>
+      </div>
+    </div>
+  </div>
+  <div class="themes">
+    <div class="theme rise"><b>The Tampa Cuban</b><span>The dish reviewers name most often, salami and all.</span></div>
+    <div class="theme rise"><b>Friendly faces</b><span>People mention being looked after by the same team for years.</span></div>
+    <div class="theme rise"><b>Fair prices</b><span>Good food for the money comes up again and again.</span></div>
+    <div class="theme rise"><b>Coffee on the patio</b><span>Outdoor seating and a morning coffee stop for riders and walkers.</span></div>
+  </div>
+</section>
+
+<section class="cater" id="catering" aria-labelledby="ct">
+  <img src="https://www.havanadreamers.com/wp-content/uploads/2015/02/CATERING-2.png" alt="A long catering buffet with covered chafing dishes and trays of food" width="1900" height="1262" loading="lazy">
+  <div class="in rise">
+    <h2 id="ct">Bring Cuban food to the party</h2>
+    <p style="margin-top:16px">Roast pork, rice and beans, pressed sandwiches and pastries for your next event. Ask for the catering menu.</p>
+    <ul class="events">
+      <li>Banquets</li><li>Business meetings</li><li>Birthday parties</li><li>Wedding showers</li><li>Baby showers</li>
+    </ul>
+    <div class="btns">
+      <a class="btn solid" href="tel:+17278077990">Call about catering</a>
+      <a class="btn ghost" href="https://www.havanadreamers.com/catering/">Catering details</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="vs">
+  <figure class="rise">
+    <img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/HDC-Counter-2-2-1.png" alt="Inside Havana Dreamers: the order counter, shelves and menu board" width="1900" height="1069" loading="lazy">
+    <figcaption>The counter at 3104 Town Ave.</figcaption>
+  </figure>
+  <div class="rise">
+    <h2 id="vs">Find us in Trinity</h2>
+    <p class="addr" style="margin-top:18px">3104 Town Ave., Suite 107<br>Trinity, FL 34655</p>
+    <table class="hours num" id="hours" aria-label="Opening hours">
+      <tbody></tbody>
+    </table>
+    <ul class="perks">
+      <li>Dine-in</li><li>Pick-up</li><li>Delivery: call for details</li><li>Gift certificates</li>
+    </ul>
+    <div class="btns">
+      <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=3104+Town+Ave+Suite+107+Trinity+FL+34655" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn ghost" href="tel:+17278077990">(727) 807-7990</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <div>
+      <img src="https://www.havanadreamers.com/wp-content/uploads/2023/09/Havana-Dreamers-White.png" alt="Havana Dreamers logo" width="92" height="54" loading="lazy">
+      <div>Bringing the taste of Latin America to Trinity, Florida.</div>
+    </div>
+    <div>3104 Town Ave., Suite 107, Trinity, FL 34655<br><a href="tel:+17278077990">(727) 807-7990</a><br>
+      <a href="https://www.facebook.com/HavanaDreamersCafe/" rel="noopener">Facebook</a> &middot; <a href="https://www.instagram.com/havanadreamers/" rel="noopener">Instagram</a></div>
+  </div>
+  <p class="concept">Concept preview - not affiliated with Havana Dreamers Cafe until approved. Menu, prices and hours from the cafe's own 2025 menu on havanadreamers.com; photos from havanadreamers.com. Rating from Google Maps, December 2026.</p>
+</footer>
+
+<script>
+(function(){
+  // Hours from the cafe's 2025 menu (0 = Sunday)
+  var HOURS = {0:[7,0,16,0],1:[7.5,0,15,0],2:[7.5,0,15,0],3:[7.5,0,15,0],4:[7.5,0,15,0],5:[7.5,0,16,0],6:[7,0,16,0]};
+  var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  function fmt(h){var hr=Math.floor(h),m=Math.round((h-hr)*60);var ap=hr>=12?"PM":"AM";var h12=hr%12||12;return h12+(m?":"+(m<10?"0":"")+m:"")+" "+ap;}
+  var now;
+  try{
+    var parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value});
+    now={d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday),t:(parseInt(o.hour,10)%24)+parseInt(o.minute,10)/60};
+  }catch(e){var d=new Date();now={d:d.getDay(),t:d.getHours()+d.getMinutes()/60};}
+  var tb=document.querySelector("#hours tbody");
+  [1,2,3,4,5,6,0].forEach(function(i){
+    var tr=document.createElement("tr");if(i===now.d)tr.className="today";
+    tr.innerHTML="<td>"+DAYS[i]+(i===now.d?" (today)":"")+"</td><td>"+fmt(HOURS[i][0])+" - "+fmt(HOURS[i][2])+"</td>";
+    tb.appendChild(tr);
+  });
+  var h=HOURS[now.d],txt=document.getElementById("statusText"),dot=document.getElementById("dot");
+  if(now.t>=h[0]&&now.t<h[2]){txt.textContent="Open now until "+fmt(h[2]);}
+  else{
+    dot.classList.add("closed");
+    if(now.t<h[0]){txt.textContent="Closed now. Opens today at "+fmt(h[0]);}
+    else{var n=(now.d+1)%7;txt.textContent="Closed now. Opens "+(n===0?"Sunday":DAYS[n])+" at "+fmt(HOURS[n][0]);}
+  }
+
+  // Menu from the 2025 menu PDFs on havanadreamers.com. s = sandwich (takes a bread choice)
+  var MENU={
+    "Breakfast":[
+      ["Cuban Toast",3.00],["Cuban Toast with cheese",3.75],["Churro Toast",3.50],
+      ["Bacon, Egg & Cheese",6.25,"Sandwich",1],["Sausage, Egg & Cheese",6.25,"Sandwich",1],["Ham, Egg & Cheese",6.25,"Sandwich",1],
+      ["Guava Pastry",3.00],["Guava & Cheese Pastry",3.00],["Croquetas (3)",3.25,"Ham, chicken or cheese"],
+      ["Bagel with Cream Cheese",3.25],["Bakery Muffin",3.00],["French Toast Sticks",3.50,"With syrup"]],
+    "Lunch":[
+      ["Miami Cuban",8.50,"Pork, ham, Swiss, mustard, mayo, pickles",1],["Tampa Cuban",9.00,"The Miami, plus salami",1],
+      ["Chicken Bacon Ranch",8.50,"Swiss, lettuce, tomato",1],["Sloppy Cuban",8.50,"Picadillo pressed with Swiss",1],
+      ["Roast Pork Sandwich",8.00,"",1],["Roast Pork Meal",10.50,"Black beans, yellow rice, Cuban toast"],
+      ["Picadillo Meal",10.75,"Black beans, white rice, Cuban bread"]],
+    "Latin sides":[
+      ["Black Beans & Yellow Rice",4.00],["Empanada",3.75,"Assorted"],["Stuffed Potato",3.75],["Plantains",3.00],["Tostones",3.75]],
+    "Deli & salad":[
+      ["Ham Sandwich",7.75,"",1],["Turkey Sandwich",7.75,"",1],["Cranberry Pecan Chicken Salad",7.75,"Sandwich",1],
+      ["Veggie Sandwich",7.75,"Roasted red pepper hummus",1],["Garden Salad",7.00],["Add chicken to salad",4.25],["Chips",2.50]],
+    "Coffee & drinks":[
+      ["Cafe con Leche, small",4.00],["Cafe con Leche, large",4.75],["Espresso Double",3.50],["Cappuccino",5.25],
+      ["Cafe Mocha",5.25],["Latte, small",4.00],["Latte, large",4.50],["Coffee, small",3.00],["Coffee, large",3.50],
+      ["Iced Coffee",4.25],["Chai Tea Latte",5.50],["Frozen Cooler",5.50,"Mocha, caramel or vanilla"],
+      ["Fruit Smoothie",5.50,"Strawberry, peach, mango, colada"],["Latin Soda",3.00,"Jupina, Materva, Coco Rico"],["Lemonade",4.25]]
+  };
+  var BREADS=["Cuban","Media Noche","Kaiser","Multigrain","Wrap"];
+  var bread="Cuban",tray=[];
+  var tabs=document.getElementById("tabs"),items=document.getElementById("items"),breads=document.getElementById("breads");
+  BREADS.forEach(function(b,i){
+    var l=document.createElement("label");
+    l.innerHTML='<input type="radio" name="bread" value="'+b+'"'+(i===0?" checked":"")+'> '+b;
+    l.querySelector("input").addEventListener("change",function(){bread=b;});
+    breads.appendChild(l);
+  });
+  function money(n){return "$"+n.toFixed(2);}
+  function show(cat){
+    Array.prototype.forEach.call(tabs.children,function(t){t.setAttribute("aria-selected",t.dataset.cat===cat?"true":"false");});
+    var hasS=MENU[cat].some(function(x){return x[3];});
+    breads.style.display=hasS?"flex":"none";
+    items.innerHTML="";
+    MENU[cat].forEach(function(x){
+      var b=document.createElement("button");b.type="button";b.className="item";
+      b.innerHTML="<span>"+x[0]+(x[2]?"<small>"+x[2]+"</small>":"")+"</span><span class='pr num'>"+money(x[1])+"</span>";
+      b.addEventListener("click",function(){
+        tray.push({n:x[0]+(x[3]?" on "+bread:""),p:x[1]});render();
+        b.classList.add("added");setTimeout(function(){b.classList.remove("added")},500);
+      });
+      items.appendChild(b);
+    });
+  }
+  Object.keys(MENU).forEach(function(cat,i){
+    var t=document.createElement("button");t.type="button";t.role="tab";t.textContent=cat;t.dataset.cat=cat;
+    t.addEventListener("click",function(){show(cat)});tabs.appendChild(t);
+  });
+  var list=document.getElementById("trayList"),total=document.getElementById("total");
+  function render(){
+    list.innerHTML="";
+    if(!tray.length){list.innerHTML='<li class="empty">Nothing yet. Start with a cafe con leche?</li>';}
+    var sum=0;
+    tray.forEach(function(it,i){
+      sum+=it.p;
+      var li=document.createElement("li");
+      li.innerHTML="<span>"+it.n+"</span><span class='num'>"+money(it.p)+" <button type='button' aria-label='Remove "+it.n+"'>&times;</button></span>";
+      li.querySelector("button").addEventListener("click",function(){tray.splice(i,1);render();});
+      list.appendChild(li);
+    });
+    total.textContent=money(sum);
+  }
+  show("Breakfast");
+
+  // reveal on scroll (transform only)
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in-view");io.unobserve(e.target);}})},{threshold:.12});
+    document.querySelectorAll(".rise").forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll(".rise").forEach(function(el){el.classList.add("in-view")});}
+})();
+</script>
+</body>
+</html>
