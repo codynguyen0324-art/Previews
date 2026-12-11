@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernini of Ybor | Innovative Italian in Ybor City, Tampa</title>
+<meta name="description" content="Concept preview of a new website for Bernini of Ybor, 1702 E. 7th Ave, Ybor City, Tampa. Italian lunch and dinner, $4 SKYY martinis until 7 PM and half-off pasta and entrees 4 to 7 PM daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#14100e;
+  --room:#1e1815;
+  --room-2:#2a221e;
+  --marble:#eceeed;
+  --marble-2:#dfe3e2;
+  --ink:#1b1715;
+  --stone:#5d5853;
+  --gilt:#c9a25b;
+  --gilt-soft:#e2c891;
+  --chianti:#8e2a30;
+  --text-on-dark:#efe9e2;
+  --muted-on-dark:#b9ada2;
+  --display:"Bodoni Moda", "Didot", Georgia, serif;
+  --body:"Work Sans", system-ui, sans-serif;
+  --step-0:clamp(1rem,.96rem + .2vw,1.1rem);
+  --step-1:clamp(1.2rem,1.1rem + .5vw,1.45rem);
+  --step-2:clamp(1.6rem,1.3rem + 1.2vw,2.3rem);
+  --step-3:clamp(2.2rem,1.6rem + 2.6vw,3.8rem);
+  --step-4:clamp(3rem,2rem + 5vw,6.4rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--night);color:var(--text-on-dark);font-family:var(--body);font-size:var(--step-0);line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem clamp(1rem,3vw,2.5rem);transition:background .35s ease}
+.bar.solid{background:rgba(20,16,14,.94)}
+.bar .mark{font-family:var(--display);font-size:1.35rem;letter-spacing:.06em;text-decoration:none}
+.bar nav{display:flex;gap:1.4rem;font-size:.95rem}
+.bar nav a{text-decoration:none;color:var(--muted-on-dark);transition:color .2s}
+.bar nav a:hover{color:var(--gilt-soft)}
+.bar .call{text-decoration:none;border:1px solid var(--gilt);color:var(--gilt-soft);padding:.45rem .9rem;border-radius:999px;font-size:.92rem;white-space:nowrap;transition:background .2s,color .2s}
+.bar .call:hover{background:var(--gilt);color:var(--night)}
+@media (max-width:820px){.bar nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:settle 2.4s ease-out forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,16,14,.88) 0%,rgba(20,16,14,.6) 45%,rgba(20,16,14,.1) 80%),linear-gradient(180deg,rgba(20,16,14,.55) 0%,rgba(20,16,14,0) 25%,rgba(20,16,14,.85) 100%)}
+.hero .inner{position:relative;z-index:1;padding:0 0 clamp(3rem,9vh,6rem)}
+.hero h1{font-size:var(--step-4);letter-spacing:.01em}
+.hero .motto{font-family:var(--display);font-style:italic;font-size:var(--step-2);color:var(--gilt-soft);margin-top:.5rem}
+.hero p:not(.motto){max-width:34rem;margin-top:1.2rem;color:var(--text-on-dark);font-size:var(--step-1);font-weight:400}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-weight:500;padding:.95rem 1.4rem;border-radius:999px;transition:transform .2s ease,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gilt);color:var(--night)}
+.btn.gold:hover{background:var(--gilt-soft)}
+.btn.line{border:1px solid rgba(239,233,226,.6);color:var(--text-on-dark)}
+.btn.line:hover{background:var(--text-on-dark);color:var(--night)}
+.hero p.meta{margin-top:2rem;font-size:.95rem;color:var(--muted-on-dark)}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}}
+
+/* clock */
+.clock{padding:clamp(4rem,10vw,7.5rem) 0;background:var(--room)}
+.clock-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+@media (max-width:900px){.clock-grid{grid-template-columns:1fr}}
+.clock h2{font-size:var(--step-3)}
+.clock h2 i{color:var(--gilt-soft)}
+.clock .lede{margin-top:1rem;color:var(--muted-on-dark);max-width:28rem}
+.clock .side-photo{margin-top:2rem;border-radius:4px;overflow:hidden;aspect-ratio:4/5;max-width:360px}
+.clock .side-photo img{width:100%;height:100%;object-fit:cover}
+.picker{background:var(--room-2);border:1px solid rgba(201,162,91,.28);border-radius:6px;padding:clamp(1.2rem,3vw,2rem)}
+.days{display:flex;flex-wrap:wrap;gap:.4rem}
+.days button{font:inherit;font-size:.92rem;background:transparent;color:var(--text-on-dark);border:1px solid rgba(239,233,226,.25);padding:.45rem .8rem;border-radius:999px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.days button:hover{border-color:var(--gilt)}
+.days button[aria-pressed="true"]{background:var(--gilt);border-color:var(--gilt);color:var(--night)}
+.time-row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-top:1.6rem}
+.time-row label{color:var(--muted-on-dark);font-size:.95rem}
+.time-row output{font-family:var(--display);font-size:var(--step-2);color:var(--gilt-soft);font-variant-numeric:lining-nums}
+input[type=range]{width:100%;margin-top:.6rem;accent-color:var(--gilt)}
+.ticks{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted-on-dark);margin-top:.2rem}
+.verdict{margin-top:1.6rem;display:grid;gap:.6rem}
+.pill{display:flex;align-items:center;gap:.7rem;padding:.75rem 1rem;border-radius:6px;background:rgba(239,233,226,.05);font-size:.98rem;transition:background .3s}
+.pill .dot{width:.7rem;height:.7rem;border-radius:50%;background:#6b625b;flex:none;transition:background .3s}
+.pill.on{background:rgba(201,162,91,.14)}
+.pill.on .dot{background:var(--gilt)}
+.pill.shut .dot{background:var(--chianti)}
+.menu-out{margin-top:1.6rem}
+.menu-out h3{font-size:var(--step-1);margin-bottom:.6rem}
+.dish-list{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem}
+@media (max-width:560px){.dish-list{columns:1}}
+.dish-list li{break-inside:avoid;display:flex;justify-content:space-between;gap:.8rem;padding:.42rem 0;border-bottom:1px solid rgba(239,233,226,.09);font-size:.93rem}
+.dish-list .p{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--muted-on-dark)}
+.dish-list .p s{opacity:.55;margin-right:.35rem}
+.dish-list .p b{color:var(--gilt-soft);font-weight:600}
+.fine{margin-top:1rem;font-size:.82rem;color:var(--muted-on-dark)}
+
+/* collection */
+.collection{background:var(--marble);color:var(--ink);padding:clamp(4rem,10vw,7.5rem) 0}
+.collection h2{font-size:var(--step-3);max-width:18ch}
+.collection .lede{margin-top:1rem;color:var(--stone);max-width:36rem}
+.plates{display:grid;grid-template-columns:repeat(12,1fr);gap:1.1rem;margin-top:2.8rem}
+.plate{margin:0;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 1px 2px rgba(27,23,21,.08),0 18px 40px -24px rgba(27,23,21,.35);transition:transform .35s ease,box-shadow .35s ease}
+.plate:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(27,23,21,.08),0 26px 50px -24px rgba(27,23,21,.45)}
+.plate .ph{aspect-ratio:4/3;overflow:hidden}
+.plate .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.plate:hover .ph img{transform:scale(1.04)}
+.plate figcaption{padding:1rem 1.1rem 1.2rem}
+.plate h3{font-size:1.35rem}
+.plate .mat{font-size:.9rem;color:var(--stone);margin-top:.35rem}
+.plate .price{margin-top:.6rem;font-family:var(--display);font-style:italic;color:var(--chianti)}
+.p1{grid-column:span 7}.p2{grid-column:span 5}.p3{grid-column:span 4}.p4{grid-column:span 4}.p5{grid-column:span 4}
+.p1 .ph{aspect-ratio:16/10}.p2 .ph{aspect-ratio:auto;height:calc(100% - 0px)}
+.p2{display:flex;flex-direction:column}.p2 .ph{flex:1;min-height:240px}
+@media (max-width:900px){.p1,.p2{grid-column:span 12}.p3,.p4,.p5{grid-column:span 6}.p5{grid-column:span 12}}
+@media (max-width:560px){.p3,.p4,.p5{grid-column:span 12}}
+.photo-note{margin-top:1.4rem;font-size:.85rem;color:var(--stone)}
+
+/* praise */
+.praise{position:relative;padding:clamp(4.5rem,11vw,8rem) 0;overflow:hidden}
+.praise>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
+.praise .wrap{position:relative}
+.score{display:flex;align-items:baseline;gap:1.2rem;flex-wrap:wrap}
+.score .big{font-family:var(--display);font-size:clamp(4rem,3rem + 6vw,8rem);line-height:1;color:var(--gilt-soft)}
+.score .of{font-size:var(--step-1)}
+.score .of a{color:var(--gilt-soft)}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:2.4rem}
+.theme{background:rgba(20,16,14,.78);border:1px solid rgba(201,162,91,.25);border-radius:6px;padding:1.3rem}
+.theme h3{font-size:1.35rem;color:var(--text-on-dark)}
+.theme p{margin-top:.45rem;color:var(--muted-on-dark);font-size:.95rem}
+
+/* parties */
+.parties{background:var(--marble-2);color:var(--ink);padding:clamp(4rem,10vw,7.5rem) 0}
+.parties-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+@media (max-width:900px){.parties-grid{grid-template-columns:1fr}}
+.parties h2{font-size:var(--step-3)}
+.parties .lede{margin-top:1rem;color:var(--stone);max-width:32rem}
+.occasions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;padding:0;list-style:none}
+.occasions li{background:#fff;border:1px solid rgba(27,23,21,.12);border-radius:999px;padding:.4rem .85rem;font-size:.9rem}
+.ranges{margin-top:1.8rem;display:grid;gap:.6rem}
+.range{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid rgba(27,23,21,.15);padding:.55rem 0}
+.range span:last-child{font-family:var(--display);font-style:italic;color:var(--chianti);white-space:nowrap}
+.parties .btn.dark{background:var(--ink);color:var(--marble);margin-top:1.8rem}
+.parties .btn.dark:hover{background:var(--chianti)}
+.parties .photo{border-radius:4px;overflow:hidden;aspect-ratio:4/5}
+.parties .photo img{width:100%;height:100%;object-fit:cover}
+
+/* story */
+.story{padding:clamp(4.5rem,11vw,8rem) 0;background:var(--night)}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+@media (max-width:900px){.story-grid{grid-template-columns:1fr}}
+.story blockquote{margin:0;font-family:var(--display);font-style:italic;font-size:var(--step-3);line-height:1.1;color:var(--gilt-soft)}
+.story h2{font-size:var(--step-2)}
+.story p{margin-top:1rem;color:var(--muted-on-dark);max-width:34rem}
+
+/* visit */
+.visit{background:var(--room);padding:clamp(4rem,10vw,7rem) 0}
+.visit-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,5vw,4rem)}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr}}
+.visit h2{font-size:var(--step-3)}
+.visit address{font-style:normal;margin-top:1.2rem;font-size:var(--step-1);line-height:1.45}
+.visit .notes{margin-top:1.2rem;color:var(--muted-on-dark);display:grid;gap:.4rem}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours td{padding:.7rem .2rem;border-bottom:1px solid rgba(239,233,226,.1)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:var(--gilt-soft)}
+.hours tr.today td:first-child::after{content:"  today";font-size:.8rem;color:var(--muted-on-dark)}
+.neighbors{margin-top:1.6rem;background:rgba(201,162,91,.1);border:1px solid rgba(201,162,91,.3);border-radius:6px;padding:1.1rem 1.2rem}
+.neighbors h3{font-size:1.3rem}
+.neighbors p{margin-top:.35rem;color:var(--muted-on-dark);font-size:.95rem}
+
+footer{padding:2.5rem 0 3rem;background:var(--night);color:var(--muted-on-dark);font-size:.88rem}
+footer .wrap{display:grid;gap:.6rem}
+footer strong{color:var(--text-on-dark);font-weight:500}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+:focus-visible{outline:2px solid var(--gilt);outline-offset:3px}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Bernini of Ybor | Innovative Italian in Ybor City, Tampa an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#top">Bernini</a>
+  <nav aria-label="Sections">
+    <a href="#clock">The 4-to-7</a>
+    <a href="#collection">Menu</a>
+    <a href="#parties">Private parties</a>
+    <a href="#visit">Hours &amp; directions</a>
+  </nav>
+  <a class="call" href="tel:+18132429555">Call 813-242-9555</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=2000&q=75" alt="Candlelit restaurant table with wine glasses and a plated dish" width="2000" height="1333" fetchpriority="high">
+  <div class="inner wrap">
+    <h1>Bernini of Ybor</h1>
+    <p class="motto">Taste is a matter of art.</p>
+    <p>Innovative Italian on 7th Avenue, in the heart of historic Ybor City. Lunch, dinner, a serious wine list, and no dress code.</p>
+    <div class="actions">
+      <a class="btn gold" href="tel:+18132429555">Call for a table</a>
+      <a class="btn line" href="#clock">Is the 4-to-7 on?</a>
+    </div>
+    <p class="meta">1702 E. 7th Ave, Tampa &middot; Open daily &middot; Reservations strongly recommended</p>
+  </div>
+</section>
+
+<section class="clock" id="clock">
+  <div class="wrap clock-grid">
+    <div class="reveal">
+      <h2>The Ybor <i>clock</i></h2>
+      <p class="lede">Pick a day and a time. See if Bernini is open, whether $4 martinis and half-off pasta and entr&eacute;es are on, and what dinner costs then.</p>
+      <div class="side-photo"><img src="https://images.unsplash.com/photo-1575023782549-62ca0d244b39?w=800&q=70" alt="A martini with olives on a dark table" width="800" height="1200" loading="lazy"></div>
+    </div>
+    <div class="picker reveal" aria-live="polite">
+      <div class="days" id="days" role="group" aria-label="Day"></div>
+      <div class="time-row">
+        <label for="t">Arriving at</label>
+        <output id="tout" for="t">6:00 PM</output>
+      </div>
+      <input type="range" id="t" min="630" max="1410" step="15" value="1080" aria-label="Arrival time">
+      <div class="ticks"><span>10:30a</span><span>4p</span><span>7p</span><span>11:30p</span></div>
+      <div class="verdict">
+        <div class="pill" id="vOpen"><span class="dot"></span><span></span></div>
+        <div class="pill" id="vMart"><span class="dot"></span><span></span></div>
+        <div class="pill" id="vHalf"><span class="dot"></span><span></span></div>
+      </div>
+      <div class="menu-out">
+        <h3 id="menuHead">Dinner pasta &amp; entr&eacute;es</h3>
+        <ul class="dish-list" id="dishes"></ul>
+        <p class="fine">Prices from Bernini's dinner menu (August 2025 PDF) and specials page. Before tax and tip. MKT means market price. Ask your server which dishes the 4-to-7 covers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="collection" id="collection">
+  <div class="wrap">
+    <h2 class="reveal">The collection</h2>
+    <p class="lede reveal">A few pieces from the dinner menu, written the way a gallery labels its works: the title, what it is made of, and its price.</p>
+    <div class="plates">
+      <figure class="plate p1 reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1400&q=70" alt="Ribbon pasta with braised meat in a dark pan" width="1400" height="933" loading="lazy"></div>
+        <figcaption><h3>Fettuccine Bolognese</h3><p class="mat">Ground veal and pork, a splash of red wine, plum tomatoes, finished with mascarpone</p><p class="price">36</p></figcaption>
+      </figure>
+      <figure class="plate p2 reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?w=1000&q=70" alt="Seafood pasta with clams in a blue bowl" width="1000" height="1250" loading="lazy"></div>
+        <figcaption><h3>Cioppino</h3><p class="mat">Shrimp, clams, salmon and mussels in tomato saffron broth over fettuccine</p><p class="price">46</p></figcaption>
+      </figure>
+      <figure class="plate p3 reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900&q=70" alt="Sliced steak with fries on a white plate" width="900" height="600" loading="lazy"></div>
+        <figcaption><h3>Andres bistecca</h3><p class="mat">NY strip, fingerling potatoes, bleu cheese cream</p><p class="price">Market price</p></figcaption>
+      </figure>
+      <figure class="plate p4 reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900&q=70" alt="Penne in red sauce with grated cheese" width="900" height="1125" loading="lazy"></div>
+        <figcaption><h3>Penne Sicilia</h3><p class="mat">House veal meatballs, Italian sausage, egg, red sauce, ricotta impastata</p><p class="price">36</p></figcaption>
+      </figure>
+      <figure class="plate p5 reveal">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=70" alt="Sliced pizza on a wooden board" width="900" height="1125" loading="lazy"></div>
+        <figcaption><h3>Di Parma pizza</h3><p class="mat">Prosciutto, grape tomatoes, fresh mozzarella, arugula, white truffle oil</p><p class="price">24</p></figcaption>
+      </figure>
+    </div>
+    <p class="photo-note">Scene photos for this preview only (Unsplash). Bernini's own dish photos replace them before anything goes live.</p>
+  </div>
+</section>
+
+<section class="praise" id="reviews">
+  <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1800&q=60" alt="" width="1800" height="1200" loading="lazy">
+  <div class="wrap">
+    <div class="score reveal">
+      <span class="big">4.4</span>
+      <span class="of">stars from 2,502 Google reviews<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Bernini+of+Ybor+1702+E+7th+Ave+Tampa+FL" target="_blank" rel="noopener">Read them on Google</a></span>
+    </div>
+    <div class="themes">
+      <div class="theme reveal"><h3>The happy hour</h3><p>The most talked-about thing by far: over 200 reviews bring up the late-afternoon deals.</p></div>
+      <div class="theme reveal"><h3>The crispy duck</h3><p>The dish guests name again and again, along with the chicken Parmesan.</p></div>
+      <div class="theme reveal"><h3>A seat on 7th</h3><p>Outdoor tables for watching Ybor go by, and an upstairs room people mention.</p></div>
+      <div class="theme reveal"><h3>Staff who stay</h3><p>Guests notice long-time servers and service that pays attention.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="parties" id="parties">
+  <div class="wrap parties-grid">
+    <div class="reveal">
+      <h2>Your party, our rooms</h2>
+      <p class="lede">The banquet manager sits down with you to plan the menu, the room layout and the service, around your guests and your budget.</p>
+      <ul class="occasions">
+        <li>Holiday parties</li><li>Birthdays</li><li>Baby showers</li><li>Engagement parties</li><li>Bridal showers</li><li>Rehearsal dinners</li><li>Wedding receptions</li><li>Retirements</li><li>Sales meetings &amp; seminars</li><li>Awards luncheons &amp; dinners</li>
+      </ul>
+      <div class="ranges">
+        <div class="range"><span>Private party lunch menus</span><span>$29.95 to $44.95</span></div>
+        <div class="range"><span>Private party dinner menus</span><span>$49.95 to $61.95</span></div>
+        <div class="range"><span>Premium dinner menus</span><span>$75.95 to $129.95</span></div>
+      </div>
+      <a class="btn dark" href="tel:+18132429555">Plan it: 813-242-9555</a>
+    </div>
+    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&q=70" alt="A restaurant dining room with set tables and pendant lights" width="1000" height="1250" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap story-grid">
+    <blockquote class="reveal">Restaurants are in his blood.</blockquote>
+    <div class="reveal">
+      <h2>Jason Fernandez</h2>
+      <p>A fourth-generation Tampa native who learned hospitality next door from Adela Gonzmart of the Columbia, then worked with Ella Brennan at Commander's Palace and with Wolfgang Puck before coming home to Ybor. Bernini has been a 7th Avenue fixture for over 30 years.</p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <h2>Find us on 7th</h2>
+      <address>1702 E. 7th Ave<br>Ybor City, Tampa, FL 33605</address>
+      <div class="actions">
+        <a class="btn gold" href="tel:+18132429555">813-242-9555</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=1702+E+7th+Ave+Tampa+FL+33605" target="_blank" rel="noopener">Directions</a>
+      </div>
+      <div class="notes">
+        <span>No dress code. Reservations strongly recommended.</span>
+        <span>Gluten-free items available.</span>
+        <span><a href="mailto:info@berniniofybor.com">info@berniniofybor.com</a></span>
+      </div>
+    </div>
+    <div class="reveal">
+      <table class="hours" aria-label="Opening hours">
+        <tbody id="hours"></tbody>
+      </table>
+      <div class="neighbors">
+        <h3>Friends &amp; Neighbors</h3>
+        <p>Live or work nearby? Ask your server about the Friends &amp; Neighbors discount for local residents and businesses: up to 20% off food.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Concept preview - not affiliated with Bernini of Ybor until approved.</strong></p>
+    <p>Menu, prices, hours and specials come from berniniofybor.com (read December 2026). Rating from Google Maps. Photos are free-licence scene photos from Unsplash, not Bernini's own.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var FULL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  // minutes from midnight, from their contact page
+  var HOURS={0:[660,1260],1:[690,1320],2:[690,1320],3:[690,1320],4:[690,1320],5:[690,1380],6:[690,1380]};
+  var MART=[690,1140], HALF=[960,1140];
+  var MENU=[
+    ["Tortelloni carbonara",36],["Penne Sicilia",36],["Fettuccine Bolognese",36],["Veal lasagna",36],
+    ["Shrimp orecchiette",37],["Shrimp Florentine risotto",37],["Gnocchi with beef ragout",38],["Shrimp scampi",38],
+    ["Ravioli",34],["Stuffed shells",32],["Shrimp & crab fra diablo",44],["Cioppino",46],
+    ["Blackened salmon",40],["Crispy duck",40],["Chicken Parmesan",38],["Chicken arrosto",38],
+    ["Pork osso bucco",42],["Dry-aged BBQ pork tomahawk",54],["Pistachio grouper",null],["Veal chop",null],
+    ["8 oz filet",null],["Andres bistecca",null]
+  ];
+  function fmt(m){var h=Math.floor(m/60),mi=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+":"+(mi<10?"0":"")+mi+" "+ap}
+  function money(n){return "$"+(n%1?n.toFixed(2):n)}
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/New_York"}));
+  var day=now.getDay();
+  var t=document.getElementById("t");
+  var nm=now.getHours()*60+now.getMinutes();
+  nm=Math.round(nm/15)*15; if(nm<630)nm=1080; if(nm>1410)nm=1080; t.value=nm;
+
+  var daysEl=document.getElementById("days");
+  DAYS.forEach(function(d,i){
+    var b=document.createElement("button");b.type="button";b.textContent=d;b.setAttribute("aria-label",FULL[i]);
+    b.addEventListener("click",function(){day=i;render()});daysEl.appendChild(b);
+  });
+  function set(el,state,text){el.className="pill"+(state?" "+state:"");el.lastElementChild.textContent=text}
+  function render(){
+    var m=+t.value;
+    Array.prototype.forEach.call(daysEl.children,function(b,i){b.setAttribute("aria-pressed",i===day?"true":"false")});
+    document.getElementById("tout").textContent=fmt(m);
+    var h=HOURS[day], open=m>=h[0]&&m<h[1];
+    set(document.getElementById("vOpen"),open?"on":"shut",open?"Open. "+FULL[day]+" hours are "+fmt(h[0])+" to "+fmt(h[1])+".":"Closed then. "+FULL[day]+" hours are "+fmt(h[0])+" to "+fmt(h[1])+".");
+    var mart=open&&m>=MART[0]&&m<MART[1];
+    set(document.getElementById("vMart"),mart?"on":"",mart?"$4 SKYY martinis are on until 7:00 PM.":"$4 SKYY martinis run 11:30 AM to 7:00 PM daily.");
+    var half=open&&m>=HALF[0]&&m<HALF[1];
+    set(document.getElementById("vHalf"),half?"on":"",half?"50% off pasta & entrées until 7:00 PM.":"50% off pasta & entrées runs 4:00 to 7:00 PM daily.");
+    document.getElementById("menuHead").textContent=half?"Dinner pasta & entrées at half price":"Dinner pasta & entrées";
+    var ul=document.getElementById("dishes");ul.innerHTML="";
+    MENU.forEach(function(it){
+      var li=document.createElement("li"),n=document.createElement("span"),p=document.createElement("span");
+      n.textContent=it[0];p.className="p";
+      if(it[1]===null){p.textContent="MKT"}
+      else if(half){var s=document.createElement("s");s.textContent=money(it[1]);var b=document.createElement("b");b.textContent=money(it[1]/2);p.appendChild(s);p.appendChild(b)}
+      else{p.textContent=money(it[1])}
+      li.appendChild(n);li.appendChild(p);ul.appendChild(li);
+    });
+  }
+  t.addEventListener("input",render);
+  render();
+
+  var tb=document.getElementById("hours");
+  [1,2,3,4,5,6,0].forEach(function(i){
+    var tr=document.createElement("tr");if(i===now.getDay())tr.className="today";
+    var a=document.createElement("td"),b=document.createElement("td");
+    a.textContent=FULL[i];b.textContent=fmt(HOURS[i][0])+" to "+fmt(HOURS[i][1]);
+    tr.appendChild(a);tr.appendChild(b);tb.appendChild(tr);
+  });
+
+  var bar=document.getElementById("bar");
+  function onScroll(){bar.classList.toggle("solid",window.scrollY>60)}
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+  var els=document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  } else {els.forEach(function(e){e.classList.add("in")})}
+})();
+</script>
+</body>
+</html>
