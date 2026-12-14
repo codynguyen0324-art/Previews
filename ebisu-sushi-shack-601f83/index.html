@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebisu Sushi Shack | Retro sushi izakaya in Seminole Heights, Tampa</title>
+<meta name="description" content="Ebisu Sushi Shack: a retro sushi izakaya in a 1928 Seminole Heights bungalow. Open Tuesday to Saturday, 5 to 10 PM. 5116 N Nebraska Ave, Tampa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=VT323&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#121010;
+  --night-2:#1c1817;
+  --night-3:#2a2321;
+  --lacquer:#d42a36;
+  --lacquer-deep:#a61d28;
+  --wood:#7a4a2a;
+  --wood-hi:#a8693d;
+  --phosphor:#f3efe8;
+  --dim:#b9b0a6;
+  --osd:#7dff9a;
+  --line:rgba(243,239,232,.14);
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--night);color:var(--phosphor);font:400 17px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Dela Gothic One",system-ui,sans-serif;font-weight:400;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,5vw,52px)}
+p{margin:0}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(18,16,16,.92);backdrop-filter:saturate(1.2);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:16px;min-height:64px}
+.mark{display:flex;flex-direction:column;text-decoration:none;line-height:1.15}
+.mark b{font-family:"Dela Gothic One";font-weight:400;font-size:19px}
+.mark small{font-size:13px;color:var(--dim)}
+.bar nav{margin-left:auto;display:flex;gap:22px;font-weight:500}
+.bar nav a{text-decoration:none;color:var(--dim);transition:color .2s}
+.bar nav a:hover{color:var(--phosphor)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .2s ease,background .2s ease,color .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--lacquer);color:#fff}
+.btn-red:hover{background:var(--lacquer-deep)}
+.btn-ghost{border:2px solid var(--phosphor);color:var(--phosphor)}
+.btn-ghost:hover{background:var(--phosphor);color:var(--night)}
+.bar .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.marquee{position:relative;min-height:min(88vh,760px);display:grid;align-items:end;overflow:hidden}
+.marquee-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.marquee::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,16,.15) 0%,rgba(18,16,16,.45) 45%,rgba(18,16,16,.96) 100%)}
+.marquee-copy{position:relative;z-index:1;padding:120px 0 56px}
+.onair{display:inline-flex;align-items:center;gap:10px;font-family:"VT323",monospace;font-size:24px;letter-spacing:.04em;color:var(--osd);background:rgba(0,0,0,.55);padding:4px 14px;border-radius:6px}
+.onair i{width:10px;height:10px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.onair.off{color:#ffb4a8}
+.marquee h1{font-size:clamp(46px,10vw,116px);margin:18px 0 8px;max-width:11ch}
+.sign{font-size:clamp(18px,2.4vw,24px);color:var(--dim);max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* ratings */
+.ratings{padding:72px 16px;background:var(--night-2)}
+.rate-row{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.score{display:flex;align-items:baseline;gap:14px}
+.score strong{font-family:"Dela Gothic One";font-weight:400;font-size:clamp(64px,10vw,104px);color:var(--lacquer);line-height:1}
+.score span{font-size:18px;color:var(--dim)}
+.stars{color:#ffcc4d;font-size:22px;letter-spacing:3px}
+.score-link{display:inline-block;margin-top:8px;font-weight:700}
+.praise{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;margin:0;padding:0}
+.praise li{background:var(--night-3);border-radius:var(--r);padding:20px 18px}
+.praise b{display:block;font-family:"Dela Gothic One";font-weight:400;font-size:19px;margin-bottom:6px}
+.praise p{color:var(--dim);font-size:15px}
+.src{margin-top:18px;color:var(--dim);font-size:14px}
+
+/* the house */
+.house{padding:96px 0}
+.house-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.sets{position:relative;min-height:420px}
+.sets figure{margin:0;position:absolute;width:74%;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);transition:transform .4s ease}
+.sets figure:first-child{top:0;left:0;transform:rotate(-3deg)}
+.sets figure:last-child{bottom:0;right:0;transform:rotate(2.5deg)}
+.sets figure:hover{transform:rotate(0) scale(1.03);z-index:2}
+.sets figcaption{position:absolute;left:10px;bottom:10px;font-size:13px;background:rgba(0,0,0,.7);padding:2px 10px;border-radius:6px}
+.house-copy h2{margin-bottom:18px}
+.house-copy p{color:var(--dim);max-width:44ch}
+.house-copy p+p{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+
+/* channel dial */
+.dial-sec{padding:96px 0;background:radial-gradient(1200px 500px at 50% 0%,#2a1d1a 0%,var(--night) 70%)}
+.dial-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.dial-head p{color:var(--dim);max-width:46ch}
+.tv{display:grid;grid-template-columns:1fr 200px;gap:22px;background:linear-gradient(135deg,var(--wood-hi),var(--wood) 55%,#5b351d);padding:22px;border-radius:28px;border-top:1px solid rgba(255,255,255,.22)}
+.screen{position:relative;background:#0c0d0c;border-radius:42px/30px;padding:28px 30px;min-height:520px;overflow:hidden;border:10px solid #d9d2c4;box-shadow:inset 0 0 60px rgba(0,0,0,.9)}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px)}
+.osd{display:flex;justify-content:space-between;gap:12px;font-family:"VT323",monospace;color:var(--osd);font-size:26px;line-height:1}
+.chan-title{font-family:"Dela Gothic One";font-size:clamp(24px,3.4vw,34px);margin:18px 0 4px}
+.chan-note{color:var(--dim);font-size:14px;min-height:1.4em}
+.dishes{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:2px;max-height:390px;overflow:auto;padding-right:6px}
+.dishes li{display:grid;grid-template-columns:1fr auto;gap:0 16px;align-items:baseline;padding:11px 0;border-bottom:1px dashed rgba(243,239,232,.16)}
+.dishes .n{font-weight:700}
+.dishes .n em{font-style:normal;font-family:"VT323",monospace;color:#ffb4a8;font-size:18px;margin-left:8px}
+.dishes .p{font-family:"VT323",monospace;font-size:24px;color:var(--osd);text-align:right}
+.dishes .d{grid-column:1/-1;color:var(--dim);font-size:14px}
+.dishes .empty{color:var(--dim);border:0}
+.flip .screen-body{animation:flip .35s ease}
+@keyframes flip{0%{opacity:0;filter:brightness(3)}100%{opacity:1;filter:none}}
+@media (prefers-reduced-motion:reduce){.flip .screen-body{animation:none}}
+.panel{display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 6px}
+.knob{width:120px;height:120px;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#6f6a66,#2e2a28 70%);box-shadow:0 8px 18px rgba(0,0,0,.6),inset 0 2px 2px rgba(255,255,255,.2);position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.knob::before{content:"";position:absolute;left:50%;top:10px;width:16px;height:100px;margin-left:-8px;border-radius:8px;background:linear-gradient(90deg,#3c3734,#8b8580,#3c3734)}
+.knob::after{content:"";position:absolute;left:50%;top:12px;width:6px;height:18px;margin-left:-3px;border-radius:3px;background:var(--lacquer)}
+.knob:focus-visible,.chan-btns button:focus-visible,.switch button:focus-visible{outline:3px solid var(--osd);outline-offset:3px}
+.knob-lbl{font-size:14px;color:var(--dim);text-align:center}
+.chan-btns{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:100%}
+.chan-btns button{font-family:"VT323",monospace;font-size:20px;min-height:44px;border:0;border-radius:8px;background:#151211;color:var(--dim);cursor:pointer;transition:background .2s,color .2s}
+.chan-btns button[aria-pressed="true"]{background:var(--lacquer);color:#fff}
+.chan-btns button:hover{color:#fff}
+.switch{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:6px}
+.switch button{border:1px solid rgba(0,0,0,.35);background:rgba(0,0,0,.28);color:var(--dim);min-height:44px;border-radius:8px;font:700 13px "Zen Kaku Gothic New";cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--phosphor);color:var(--night)}
+.grille{width:100%;height:60px;border-radius:8px;background:repeating-linear-gradient(0deg,#151211 0 6px,#3b3330 6px 9px)}
+.legend{margin-top:18px;color:var(--dim);font-size:14px}
+
+/* film strip */
+.strip{padding:80px 0 72px;background:var(--night-2)}
+.strip h2{margin-bottom:28px}
+.reel{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:16px 10px;background:#000;border-radius:10px;position:relative}
+.reel::before,.reel::after{content:"";position:absolute;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,transparent 0 12px,#3a3330 12px 22px)}
+.reel::before{top:4px}.reel::after{bottom:4px}
+.reel img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:4px;transition:transform .35s ease,filter .35s ease;filter:saturate(.9)}
+.reel img:hover{transform:scale(1.04);filter:saturate(1.15)}
+.ph-note{margin-top:14px;font-size:14px;color:var(--dim)}
+
+/* house rules */
+.rules{padding:64px 0}
+.rules-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rule{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--r)}
+.rule .ico{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--lacquer);font-family:"Dela Gothic One";font-size:18px}
+.rule h3{font-size:18px;margin-bottom:4px}
+.rule p{color:var(--dim);font-size:15px}
+
+/* visit */
+.visit{padding:96px 0;background:linear-gradient(180deg,var(--night) 0%,#1d1310 100%)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visit h2{margin-bottom:22px}
+.hours{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-family:"VT323",monospace;font-size:22px}
+.hours tr.today td{color:var(--osd)}
+.hours tr.today td:first-child::after{content:"  tonight";font-size:13px;color:var(--osd)}
+.where p{color:var(--dim)}
+.where p+p{margin-top:10px}
+.where strong{color:var(--phosphor)}
+.where .cta{margin-top:24px}
+
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer p+p{margin-top:8px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+@media (max-width:980px){
+  .rate-row{grid-template-columns:1fr}
+  .praise{grid-template-columns:repeat(2,1fr)}
+  .house-grid,.visit-grid{grid-template-columns:1fr}
+  .tv{grid-template-columns:1fr}
+  .panel{flex-direction:row;flex-wrap:wrap;justify-content:center}
+  .chan-btns,.switch{max-width:420px}
+  .grille{display:none}
+  .reel{grid-template-columns:repeat(3,1fr)}
+  .reel img:nth-child(n+4){display:none}
+  .rules-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .bar nav{display:none}
+  .bar .btn{margin-left:auto}
+  .mark small{display:none}
+  .praise{grid-template-columns:1fr}
+  .screen{padding:20px 16px;border-width:7px;border-radius:26px/20px;min-height:460px}
+  .tv{padding:12px;border-radius:20px}
+  .knob{width:92px;height:92px}
+  .knob::before{top:8px;height:76px}
+  .sets{min-height:330px}
+  .sets figure{width:84%}
+  .reel{grid-template-columns:repeat(2,1fr)}
+  .reel img:nth-child(n+3){display:none}
+}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:99999;background:#fff3cd;color:#222;border-bottom:2px solid #c9a227;font:14px/1.4 Helvetica,Arial,sans-serif;padding:10px 14px;text-align:center"><b>Concept preview</b> made by Cody Nguyen to show Ebisu Sushi Shack | Retro sushi izakaya in Seminole Heights, Tampa an idea. This is <b>not</b> the business's official website and is not affiliated with or endorsed by it. Questions or removal: <a href="mailto:codyhelpsbiz@gmail.com">codyhelpsbiz@gmail.com</a></div>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top"><b>Ebisu Sushi Shack</b><small lang="ja">レトロな寿し居酒屋 · Seminole Heights</small></a>
+    <nav aria-label="Main">
+      <a href="#dial">Menu</a>
+      <a href="#house">The house</a>
+      <a href="#visit">Hours &amp; map</a>
+    </nav>
+    <a class="btn btn-red" href="tel:18132526393">Call 813-252-6393</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="marquee">
+    <img class="marquee-img" src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1800&q=70" alt="Salmon-topped sushi rolls lined up on a dark bar" fetchpriority="high">
+    <div class="wrap marquee-copy">
+      <p class="onair" id="onair" aria-live="polite"><i></i><span>Checking the schedule</span></p>
+      <h1>Ebisu Sushi Shack</h1>
+      <p class="sign">A retro sushi izakaya in a converted 1928 bungalow on North Nebraska Avenue.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="https://www.yelp.com/waitlist/ebisu-sushi-shack-tampa/" target="_blank" rel="noopener">Join the waitlist</a>
+        <a class="btn btn-ghost" href="#dial">Flip through the menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ratings">
+    <div class="wrap rate-row rv">
+      <div>
+        <div class="score"><strong>4.6</strong><span><span class="stars" aria-hidden="true">★★★★★</span><br>655 Google reviews</span></div>
+        <a class="score-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ebisu+Sushi+Shack+5116+N+Nebraska+Ave+Tampa+FL" target="_blank" rel="noopener">Read them on Google</a>
+      </div>
+      <ul class="praise">
+        <li><b>The fish</b><p>Guests keep coming back to how fresh and good the fish is.</p></li>
+        <li><b>The walls</b><p>Japanese movie posters and retro decor get a lot of love.</p></li>
+        <li><b>The bill</b><p>Prices people call fair for sushi this good.</p></li>
+        <li><b>The wait</b><p>It's a small room, and most say it's worth the wait.</p></li>
+      </ul>
+    </div>
+    <p class="wrap src">Rating and review count from Google Maps, December 2026. Praise summarised in our words.</p>
+  </section>
+
+  <section class="house" id="house">
+    <div class="wrap house-grid">
+      <div class="sets rv">
+        <figure><img src="https://ebisusushishack.com/wp-content/uploads/2018/06/tv_w_exterior-sign-BW_Wstand.png" width="800" height="577" alt="Black-and-white photo of the Ebisu Sushi Shack sign and bungalow at night, framed in a vintage TV"><figcaption>Out front</figcaption></figure>
+        <figure><img src="https://ebisusushishack.com/wp-content/uploads/2018/06/tv_w_interior-BW_new_800x.png" width="800" height="577" alt="Black-and-white photo of the sushi bar and stools inside, framed in a vintage TV"><figcaption>The bar</figcaption></figure>
+      </div>
+      <div class="house-copy rv">
+        <h2>Don't let the bungalow fool you</h2>
+        <p>The Chef-Owner and her husband, a long-time gaijin from Japan, set out to make a sushi place that feels like an izakaya: relaxed, a little playful, serious about the food.</p>
+        <p>Regular favourites like the Orange Sunrise and the Volcano, plus whatever's on the Specials Board.</p>
+        <div class="chips"><span>Izakaya style</span><span>Specials Board</span><span>Sake &amp; Italian barrel wines</span><span>Dine in or take out</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dial-sec" id="dial">
+    <div class="wrap">
+      <div class="dial-head rv">
+        <h2>The Channel Dial</h2>
+        <p>Turn the knob to flip through the whole menu, ten channels, every price. Switch to raw or cooked if your table is split.</p>
+      </div>
+      <div class="tv rv">
+        <div class="screen" id="screen">
+          <div class="screen-body" id="screenBody">
+            <div class="osd"><span id="osdChan">CH 01</span><span id="osdAir">--</span></div>
+            <h3 class="chan-title" id="chanTitle">Soup &amp; Salad</h3>
+            <p class="chan-note" id="chanNote"></p>
+            <ul class="dishes" id="dishes"></ul>
+          </div>
+        </div>
+        <div class="panel">
+          <button class="knob" id="knob" type="button" aria-label="Turn to the next channel"></button>
+          <p class="knob-lbl">Turn for the next channel</p>
+          <div class="chan-btns" id="chanBtns" role="group" aria-label="Channels"></div>
+          <div class="switch" role="group" aria-label="Raw or cooked">
+            <button type="button" data-f="all" aria-pressed="true">All</button>
+            <button type="button" data-f="raw" aria-pressed="false">Raw</button>
+            <button type="button" data-f="cooked" aria-pressed="false">Cooked</button>
+          </div>
+          <div class="grille" aria-hidden="true"></div>
+        </div>
+      </div>
+      <p class="legend">RAW marks items the menu stars with *: consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of food-borne illness. Prices from ebisusushishack.com/menu, December 2026.</p>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap">
+      <h2 class="rv">Sushi night on Nebraska Ave</h2>
+      <div class="reel rv">
+        <img src="https://images.unsplash.com/photo-1559410545-0bdcd187e0a6?w=600&q=70" width="600" height="800" loading="lazy" alt="Sushi rolls topped with tuna and microgreens">
+        <img src="https://images.unsplash.com/photo-1615361200141-f45040f367be?w=600&q=70" width="600" height="800" loading="lazy" alt="Chopsticks holding a piece of salmon nigiri">
+        <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?w=600&q=70" width="600" height="800" loading="lazy" alt="A dark bowl of assorted sliced raw fish">
+        <img src="https://images.unsplash.com/photo-1617196035154-1e7e6e28b0db?w=600&q=70" width="600" height="800" loading="lazy" alt="Baked sushi rolls with sauce, chopsticks lifting one">
+        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=600&q=70" width="600" height="800" loading="lazy" alt="Assorted nigiri on a black plate beside chopsticks">
+      </div>
+      <p class="ph-note">Scene photos from Unsplash, placeholders until Ebisu's own food photos go in.</p>
+    </div>
+  </section>
+
+  <section class="rules">
+    <div class="wrap rules-grid">
+      <div class="rule rv"><span class="ico" aria-hidden="true">G</span><div><h3>Gluten advisory</h3><p>Soy sauce and vinegar contain gluten, used in most dishes, especially sushi.</p></div></div>
+      <div class="rule rv"><span class="ico" aria-hidden="true">5+</span><div><h3>Bigger tables</h3><p>20% gratuity is included for parties of 5 or more.</p></div></div>
+      <div class="rule rv"><span class="ico" aria-hidden="true">豆</span><div><h3>Agedashi Doufu</h3><p>Not available on Friday or Saturday.</p></div></div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div class="rv">
+        <h2>When we're on</h2>
+        <table class="hours" id="hours">
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>5 - 10 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>5 - 10 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>5 - 10 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>5 - 10 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>5 - 10 PM</td></tr>
+        </table>
+      </div>
+      <div class="where rv">
+        <h2>Find the Shack</h2>
+        <p><strong>5116 N Nebraska Ave, Tampa, FL</strong><br>Seminole Heights</p>
+        <p>Phone <a href="tel:18132526393">813-252-6393</a><br>Email <a href="mailto:sushishack5116@gmail.com">sushishack5116@gmail.com</a></p>
+        <p>Take-out: call the restaurant directly, or order through Uber Eats.</p>
+        <div class="cta">
+          <a class="btn btn-red" href="https://www.yelp.com/waitlist/ebisu-sushi-shack-tampa/" target="_blank" rel="noopener">Join the waitlist</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=5116+N+Nebraska+Ave+Tampa+FL" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Concept preview - not affiliated with Ebisu Sushi Shack until approved.</p>
+    <p>Menu, hours and story from ebisusushishack.com. Black-and-white photos are Ebisu's own. Food scene photos: Unsplash (free licence).</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var M=[
+    {t:"Soup & Salad",note:"Extra side sauces .75",i:[
+      ["Miso Soup","","3.00"],["House Salad","","3.50"],["Seaweed Salad","","6.50"],
+      ["Kanisu","Sweet cucumber salad & krab roe","4.75"],["Takosu","Sweet cucumber salad, seaweed & 6 octopus slices","10.50"]]},
+    {t:"Small Plates",note:"Agedashi Doufu not available Friday or Saturday",i:[
+      ["Edamame","","6.00"],["Edamame Peperoncino","Salty & spicy garlic sauce","6.95"],["Krab Ragoon","Made from scratch","8.95"],
+      ["Veggie Spring Roll","","7.00"],["Geso Karage","Fried squid legs","11.95"],["Gyoza","Japanese potstickers","7.25"],
+      ["Takoyaki","","7.95"],["Agedashi Doufu","Fried tofu with savory dashi soup, daikon, green onion, bonito flake","8.50"]]},
+    {t:"Nigiri",note:"2 pieces of nigiri, or 3 slices of sashimi +$1",i:[
+      ["Tuna","","6.95",1],["Salmon","","6.95",1],["Smoked Salmon","","6.95"],["Yellow Tail","","7.25",1],["Krab","","5.95"],
+      ["Octopus","","6.95"],["Egg Tamago","","5.95"],["Mackerel","","6.95"],["Eel","","6.95"],["Smelt Roe","","6.95"],
+      ["Salmon Roe","","7.50"],["Toro Salmon","Only nigiri","7.25",1],["Aburi Toro Salmon","Only nigiri","7.75",1]]},
+    {t:"Classic Rolls",note:"",i:[
+      ["California","Krab, avocado, cucumber","7.00"],["Florida","Tuna, salmon, avocado, cream cheese, roe","8.75",1],
+      ["Mexican","Fried shrimp, avocado, roe","7.25"],["Negihama","Yellow tail, green onion","8.50",1],
+      ["Japanese Bagel","Smoked salmon, cream cheese, onion","7.95"],["Unakyu","Eel, cucumber","7.95"],
+      ["Spicy Chicken","Tempura chicken, asparagus, spicy sauce","7.25"],["Spicy Tuna","Spicy tuna, green onion, cucumber, tempura chips","7.95",1],
+      ["Tuna","Tuna, avocado","7.50",1],["Salmon","Salmon, avocado","7.50",1],
+      ["Alaskan","Salmon skin, avocado, green onion, cucumber, jalapeño (ask for availability)","7.00"],
+      ["Veggie","Avocado, cucumber, carrot","6.00"],["Veggie Special","Asparagus, mango, avocado, cucumber, carrot","6.50"],
+      ["Sweet Potato","Fried sweet potato, topped with eel sauce","6.25"]]},
+    {t:"Tappas Sushi Bar",note:"",i:[
+      ["Assorted Sashimi","3 pieces each of tuna, salmon, yellow tail","22.00",1],
+      ["Yellow Tail Carpaccio","8 pieces sliced yellow tail with daikon radish, green onion, ponzu & olive oil","18.00",1],
+      ["Salmon Groove","Fresh salmon, avocado, mango, cucumber, lemon juice, chili sauce","14.75",1],
+      ["Crunchy Garlic Tuna Sashimi","8 pieces blue fin tuna with daikon radish, green onion, topped with crunchy garlic and ponzu","18.00",1]]},
+    {t:"Special Rolls",note:"",i:[
+      ["Super Crunchy","Fried shrimp, cream cheese, avocado, topped with tempura chips, spicy mayo & eel sauce","13.00"],
+      ["Orange Sunrise","Spicy yellow tail & cucumber roll, topped with salmon, lemon & roe, finished with ponzu sauce","15.00",1],
+      ["Volcano","Krab & cucumber roll, topped with avocado, baked krab, salmon, roe & scallion, finished with spicy mayo, eel sauce","15.00"],
+      ["Rainbow","California roll, topped with salmon, tuna & avocado","14.00",1],
+      ["Heights Roll","Fried shrimp, cream cheese and avocado roll, topped with tuna, salmon, eel sauce and green onion","16.00",1],
+      ["Purple Haze","Tempura chicken & avocado roll, topped with salmon, red & green onion & spicy mayo","14.00",1],
+      ["Red Dragon","Fried shrimp & avocado roll, topped with tuna, roe, scallion, spicy mayo & eel sauce","13.00",1],
+      ["Naruto","Krab stick, spicy salmon, cucumber, avocado roll, topped with tuna, yellow tail, finished with chili ponzu","16.00",1],
+      ["Electric Eye","Spicy tuna, avocado & cream cheese roll, topped with smoked salmon, jalapeño & sriracha sauce","15.00",1],
+      ["Godzilla","Spicy salmon & cucumber roll, topped with spicy tuna, tempura chips, spicy mayo & eel sauce","15.00",1],
+      ["Yummy","Spicy baked yellow tail, topped with avocado, spicy mayo & eel sauce, tempura chips","13.00"],
+      ["Hawaiian Roll","Fried shrimp, avocado, cream cheese, pineapple, topped with sweet chili sauce","10.00"],
+      ["Pink Lady","Fresh salmon, carrot, cucumber, avocado and lettuce roll with soy paper, topped with chili ponzu (no rice)","14.00",1]]},
+    {t:"Fried Rolls",note:"",i:[
+      ["Creamy Salmon","Salmon, avocado, cream cheese, spicy mayo","14.50"],
+      ["Jabba the Hut","Spicy tuna & salmon, cream cheese, asparagus, spicy mayo & eel sauce, sesame seeds","15.50"]]},
+    {t:"Rice Bowls - Donburi",note:"Additions and exchanges extra",i:[
+      ["Spicy Tempura Chicken Don","Tempura chicken, sushi rice seasoned with furikake, avocado, spicy mayo, sriracha, green onion, seeds","14.95"],
+      ["Tekka Don","Tuna, sushi rice seasoned with furikake, avocado, green onion, seeds, served with wasabi soy sauce","16.00",1],
+      ["Spicy Tuna Don","Spicy marinade tuna, sushi rice seasoned with furikake, tuna, avocado, green onion, seeds","16.00",1],
+      ["Spicy Salmon Don","Spicy salmon, sushi rice seasoned with furikake, avocado, green onion, seeds","16.50",1],
+      ["Chirashi-Sushi","Tuna, salmon, yellowtail, krab, egg tamago, salmon roe, seasoned with smelt roe, sushi rice. No substitutions.","29.00",1]]},
+    {t:"Desserts, Drinks & Beer",note:"Cold green tea: no refill",i:[
+      ["Mochi Ice Cream","Green tea, chocolate or vanilla","3.50"],["Mochi Ice Cream Trio","One of each flavor","9.95"],["Fried Cheese Cake","","8.00"],
+      ["Green Tea","Touch of matcha. Cold 3.50 / hot","3.25"],["Iced Tea","","3.50"],["Can Soda","Coke, Diet Coke, Sprite","3.00"],
+      ["Sparkling Water","","3.50"],["Ramune Soda","Melon or strawberry, Japanese original soda","4.25"],
+      ["Kirin Light","12 oz","6.00"],["Blue Moon","12 oz","6.00"],["Kirin Ichiban","21 oz","8.95"],["Asahi Super Dry","21 oz","8.95"],["Sapporo Draft","21 oz","8.95"],
+      ["Aperol Spritz","","8.75"],["Plum Spritz","","8.50"],["Saketini","Premium Bushido sake (18% abv), lychee","11.00"],
+      ["House Sangria","Red. Grande 17.50","9.50"]]},
+    {t:"Sake & Wine",note:"Barrel wines imported from Italy. No exchange or return on premium items.",i:[
+      ["House Sake","Carafe, served hot or cold","10.00"],["Bushido “Way of the Warrior”","Premium sake (18% abv) served in a traditional masu box","9.95"],
+      ["Ozeki Nigori","","15.00"],["Kiwamihijiri - Sacred Mist","Okayama, Japan. Bottle","58"],["Rising Dragon Toryu","Fukushima, Japan. Bottle","65"],
+      ["Prosecco","By the barrel. Carafe 28","8.25"],["Pinot Grigio","Veneto. Carafe 28","8.25"],["Sauvignon Blanc","Trentino. Carafe 28","8.25"],
+      ["Novellum Chardonnay","Languedoc, France. Bottle 32","9.50"],["Plum Wine","Bottle 28","8.25"],
+      ["Pinot Noir","By the barrel, Lombardia. Carafe 28","8.25"],["Cabernet Sauvignon","Veneto. Carafe 28","8.25"],["Tilla Malbec","Mendoza, Argentina. Bottle 29","8.75"]]}
+  ];
+  var ch=0, f="all", turns=0;
+  var $=function(id){return document.getElementById(id)};
+  var btnWrap=$("chanBtns");
+  M.forEach(function(c,k){
+    var b=document.createElement("button");b.type="button";b.textContent=k+1;
+    b.setAttribute("aria-label","Channel "+(k+1)+": "+c.t);
+    b.addEventListener("click",function(){go(k)});btnWrap.appendChild(b);
+  });
+  function esc(s){return s.replace(/[&<>]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[x]})}
+  function render(){
+    var c=M[ch];
+    $("osdChan").textContent="CH "+(ch<9?"0":"")+(ch+1);
+    $("chanTitle").textContent=c.t;
+    $("chanNote").textContent=c.note;
+    var items=c.i.filter(function(x){return f==="all"||(f==="raw"?x[3]:!x[3])});
+    $("dishes").innerHTML=items.length?items.map(function(x){
+      return '<li><span class="n">'+esc(x[0])+(x[3]?'<em>RAW</em>':'')+'</span><span class="p">'+x[2]+'</span>'+(x[1]?'<span class="d">'+esc(x[1])+'</span>':'')+'</li>';
+    }).join(""):'<li class="empty">Nothing '+f+' on this channel. Turn the dial.</li>';
+    [].forEach.call(btnWrap.children,function(b,k){b.setAttribute("aria-pressed",k===ch?"true":"false")});
+    var s=$("screen");s.classList.remove("flip");void s.offsetWidth;s.classList.add("flip");
+  }
+  function go(k){ch=(k+M.length)%M.length;render()}
+  $("knob").addEventListener("click",function(){turns++;this.style.transform="rotate("+(turns*36)+"deg)";go(ch+1)});
+  [].forEach.call(document.querySelectorAll(".switch button"),function(b){
+    b.addEventListener("click",function(){
+      f=b.getAttribute("data-f");
+      [].forEach.call(document.querySelectorAll(".switch button"),function(o){o.setAttribute("aria-pressed",o===b?"true":"false")});
+      render();
+    });
+  });
+
+  /* on air: Tue-Sat 5-10 PM, Tampa time */
+  var now=new Date(), d=now.getDay(), h=now.getHours()+now.getMinutes()/60;
+  try{
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(now);
+    var g={};p.forEach(function(x){g[x.type]=x.value});
+    d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g.weekday);h=(+g.hour%24)+(+g.minute)/60;
+  }catch(e){}
+  var openDay=d>=2&&d<=6, on=openDay&&h>=17&&h<22, msg;
+  if(on)msg="On air now · until 10 PM";
+  else if(openDay&&h<17)msg="On air tonight · 5 to 10 PM";
+  else{var n=d;do{n=(n+1)%7}while(n<2);msg="Off air · back "+["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][n]+" at 5 PM"}
+  var oa=$("onair");oa.querySelector("span").textContent=msg;if(!on&&!(openDay&&h<17))oa.classList.add("off");
+  $("osdAir").textContent=on?"ON AIR":"OFF AIR";
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row&&openDay)row.className="today";
+  render();
+
+  /* reveal */
+  var rv=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    rv.forEach(function(el){io.observe(el)});
+  }else rv.forEach(function(el){el.classList.add("in")});
+})();
+</script>
+</body>
+</html>
